@@ -333,10 +333,11 @@
             </div>
 
             <div class="flex-1 overflow-y-auto p-5 space-y-4">
-                <!-- Dine in / Takeaway Toggle -->
-                <div class="bg-zinc-100 p-1 rounded-2xl grid grid-cols-2 gap-1">
-                    <button id="type-dinein" onclick="setOrderType('Dine-in')" class="py-2 rounded-xl text-xs font-bold bg-white text-zinc-900 shadow-sm transition">🍽️ Dine-in (Makan di Tempat)</button>
-                    <button id="type-takeaway" onclick="setOrderType('Takeaway')" class="py-2 rounded-xl text-xs font-bold text-zinc-600 transition">🥡 Takeaway (Bawa Pulang)</button>
+                <!-- Dine in / Takeaway / Antar Ojol Toggle -->
+                <div class="bg-zinc-100 p-1 rounded-2xl grid grid-cols-3 gap-1">
+                    <button id="type-dinein" onclick="setOrderType('Dine-in')" class="py-2 rounded-xl text-[11px] font-bold bg-white text-zinc-900 shadow-sm transition">🍽️ Dine-in</button>
+                    <button id="type-takeaway" onclick="setOrderType('Takeaway')" class="py-2 rounded-xl text-[11px] font-bold text-zinc-600 transition">🥡 Takeaway</button>
+                    <button id="type-ojol" onclick="setOrderType('Antar Ojol (QRIS)')" class="py-2 rounded-xl text-[11px] font-bold text-zinc-600 transition">🛵 Antar Ojol</button>
                 </div>
 
                 <!-- Customer Info -->
@@ -1045,15 +1046,14 @@
 
         function setOrderType(type) {
             orderType = type;
-            const dBtn = document.getElementById('type-dinein');
-            const tBtn = document.getElementById('type-takeaway');
-            if (type === 'Dine-in') {
-                dBtn.className = 'py-2 rounded-xl text-xs font-bold bg-white text-zinc-900 shadow-sm transition';
-                tBtn.className = 'py-2 rounded-xl text-xs font-bold text-zinc-600 transition';
-            } else {
-                tBtn.className = 'py-2 rounded-xl text-xs font-bold bg-white text-zinc-900 shadow-sm transition';
-                dBtn.className = 'py-2 rounded-xl text-xs font-bold text-zinc-600 transition';
-            }
+            const activeClass = 'py-2 rounded-xl text-[11px] font-bold bg-white text-zinc-900 shadow-sm transition';
+            const idleClass = 'py-2 rounded-xl text-[11px] font-bold text-zinc-600 transition';
+            document.getElementById('type-dinein').className = type === 'Dine-in' ? activeClass : idleClass;
+            document.getElementById('type-takeaway').className = type === 'Takeaway' ? activeClass : idleClass;
+            document.getElementById('type-ojol').className = type === 'Antar Ojol (QRIS)' ? activeClass : idleClass;
+            document.getElementById('cust-table').placeholder = type === 'Antar Ojol (QRIS)'
+                ? 'Alamat antar ojol...'
+                : 'No. Meja / Jam Ambil';
         }
 
         function openCart() {
@@ -1081,7 +1081,7 @@
             let msg = `Halo MinDog! Saya mau pesan dari *Buku Menu NDOG! Official*:\n\n`;
             msg += `*Tipe:* ${orderType}\n`;
             msg += `*Nama:* ${name}\n`;
-            msg += `*Meja / Jam Ambil:* ${table}\n\n`;
+            msg += `*Meja / Jam Ambil / Alamat:* ${table}\n\n`;
             msg += `*Daftar Pesanan:*\n`;
             cart.forEach((c, i) => {
                 msg += `${i + 1}. ${c.name} (${c.variant}) x${c.qty} = ${formatRp(c.price * c.qty)}\n`;
