@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buku Menu Interaktif NDOG! Official | Harga Outlet Resmi Surabaya</title>
+    <meta name="description" content="Jelajahi Buku Menu Interaktif NDOG! Official (Sego Ndog! Official) Surabaya. Harga resmi outlet mulai Rp 3.000: Sego Ndog Krispi, Indomie Hot, Katsu Ricebowl, Dimsum Mentai, hingga Es Teh S.O.L.O. Pilih mood, catat pesanan, dan pesan langsung via WhatsApp.">
+    <meta name="keywords" content="buku menu ndog, menu sego ndog, harga sego ndog surabaya, menu ndog official, sego ndog krispi, katsu ricebowl ndog, es teh solo tenggilis mejoyo, kuliner ubaya surabaya">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.ndogofficial.my.id/menu.html">
+
+    <!-- GEO Tags -->
+    <meta name="geo.region" content="ID-JI">
+    <meta name="geo.placename" content="Surabaya">
+    <meta name="geo.position" content="-7.3193;112.7679">
+    <meta name="ICBM" content="-7.3193, 112.7679">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Buku Menu Interaktif NDOG! Official — Harga Outlet Surabaya">
+    <meta property="og:description" content="Buka buku menu interaktif Sego Ndog! Official: Sego Ndog Krispi, Indomie Hot, Katsu Ricebowl, Dimsum Mentai, Goh Yong & Es Teh S.O.L.O. Ada Rekomendasi MinDog & langsung pesan via WhatsApp!">
+    <meta property="og:url" content="https://www.ndogofficial.my.id/menu.html">
+    <meta property="og:image" content="https://www.ndogofficial.my.id/assets/sego_ndog_krispi.jpg">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:site_name" content="NDOG! Official">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Buku Menu Interaktif NDOG! Official Surabaya">
+    <meta name="twitter:description" content="Cek harga resmi outlet Sego Ndog! Official, pilih mood makanmu bareng MinDog, dan langsung order via WhatsApp.">
+    <meta name="twitter:image" content="https://www.ndogofficial.my.id/assets/sego_ndog_krispi.jpg">
+
+    <link rel="icon" type="image/png" href="assets/logo.png">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Menu",
+      "name": "Buku Menu Resmi Outlet NDOG! Official (Sego Ndog!)",
+      "description": "Daftar menu lengkap dan harga resmi outlet NDOG! Official Surabaya: Sego Ndog, Ndog Bakar, Snack, Indomie Series, Ayam Popcorn, Dimsum Mentai, Spagetti, Goh Yong, Katsu Ricebowl, MinDog, dan Es Teh S.O.L.O.",
+      "url": "https://www.ndogofficial.my.id/menu.html",
+      "inLanguage": "id",
+      "provider": {
+        "@type": "Restaurant",
+        "name": "Sego Ndog! Official",
+        "url": "https://www.ndogofficial.my.id/",
+        "telephone": "+6285134252310",
+        "servesCuisine": ["Indonesian", "Egg Rice Bowl", "Comfort Food"],
+        "priceRange": "Rp 3.000 - Rp 38.000",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Jl. Tenggilis Mejoyo Selatan No.23, Kali Rungkut, Kec. Rungkut",
+          "addressLocality": "Surabaya",
+          "addressRegion": "Jawa Timur",
+          "postalCode": "60293",
+          "addressCountry": "ID"
+        }
+      }
+    }
+    </script>
+
+    <!-- Fonts & Tailwind -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            orange: '#FF6B00',
+                            amber: '#FF9500',
+                            dark: '#1D1D1F',
+                            cream: '#FFFBF5',
+                            paper: '#FFFDF9',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #F5F5F7;
+            color: #1D1D1F;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+        .book-stage {
+            perspective: 2200px;
+        }
+        .book-spread {
+            transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+            transform-style: preserve-3d;
+        }
+        .book-spread.flip-next {
+            transform: rotateY(-10deg) scale(0.985);
+            opacity: 0.55;
+        }
+        .book-spread.flip-prev {
+            transform: rotateY(10deg) scale(0.985);
+            opacity: 0.55;
+        }
+        .book-page {
+            background: linear-gradient(135deg, #FFFDF9 0%, #FFF8EE 100%);
+            box-shadow: 0 20px 50px -15px rgba(29, 29, 31, 0.14), inset 0 0 0 1px rgba(255, 107, 0, 0.12);
+        }
+        @media (min-width: 1024px) {
+            .book-page-left {
+                box-shadow: -12px 24px 48px -18px rgba(29, 29, 31, 0.16), inset -18px 0 32px -24px rgba(0, 0, 0, 0.18), inset 0 0 0 1px rgba(255, 107, 0, 0.12);
+            }
+            .book-page-right {
+                box-shadow: 12px 24px 48px -18px rgba(29, 29, 31, 0.16), inset 18px 0 32px -24px rgba(0, 0, 0, 0.18), inset 0 0 0 1px rgba(255, 107, 0, 0.12);
+            }
+        }
+        .item-highlight {
+            animation: pulseHighlight 1.8s ease-in-out 2;
+            box-shadow: 0 0 0 2px #FF6B00, 0 12px 24px -8px rgba(255, 107, 0, 0.3);
+            background-color: #FFF7ED !important;
+        }
+        @keyframes pulseHighlight {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.015); }
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="pb-28">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-xl border-b border-zinc-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+            <a href="index.html" class="flex items-center gap-2.5 group">
+                <img src="assets/logo.png" alt="Logo NDOG! Official" class="h-9 w-9 rounded-xl object-cover shadow-sm">
+                <div>
+                    <span class="font-display font-black text-lg tracking-tight text-zinc-900">NDOG! <span class="text-brand-orange">OFFICIAL</span></span>
+                    <span class="block text-[10px] font-semibold uppercase tracking-wider text-zinc-500 -mt-1">Buku Menu Outlet</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-zinc-600">
+                <a href="index.html" class="hover:text-brand-orange transition">Beranda</a>
+                <a href="menu.html" class="text-brand-orange font-bold">Buku Menu</a>
+                <a href="kemitraan.html" class="hover:text-brand-orange transition">Kemitraan</a>
+                <a href="kolaborasi.html" class="hover:text-brand-orange transition">Kolaborasi</a>
+            </nav>
+
+            <div class="flex items-center gap-2">
+                <button onclick="openCart()" class="relative inline-flex items-center gap-2 bg-zinc-900 hover:bg-brand-orange text-white text-xs sm:text-sm font-bold px-3.5 py-2 rounded-full transition shadow-sm">
+                    <span>🛒 Pesanan</span>
+                    <span id="nav-cart-count" class="bg-brand-orange text-white text-[11px] font-extrabold px-2 py-0.5 rounded-full">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero & Rekomendasi MinDog (Konsep 3) -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 pt-6 pb-4">
+        <div class="bg-gradient-to-br from-zinc-900 via-zinc-900 to-orange-950 text-white rounded-3xl p-5 sm:p-7 shadow-xl border border-zinc-800 relative overflow-hidden">
+            <div class="absolute -right-12 -top-12 w-56 h-56 bg-brand-orange/20 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+                <div>
+                    <div class="inline-flex items-center gap-2 bg-white/10 border border-white/15 px-3 py-1 rounded-full text-xs font-bold text-orange-300 mb-3">
+                        <span>📖 Harga Resmi Outlet Surabaya</span>
+                        <span>•</span>
+                        <span>Buka 07:00 – 00:00</span>
+                    </div>
+                    <h1 class="font-display font-black text-2xl sm:text-4xl tracking-tight leading-tight">
+                        Buku Menu Interaktif <span class="text-brand-orange">NDOG! Official</span>
+                    </h1>
+                    <p class="text-zinc-300 text-sm sm:text-base mt-1.5 max-w-2xl">
+                        Balik halaman buku menu kami, pilih mood makanmu bareng <strong class="text-white">MinDog</strong>, lalu catat pesanan & kirim langsung ke WhatsApp kasir tanpa antre.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-2.5 shrink-0">
+                    <button onclick="spinRandomMenu()" class="inline-flex items-center gap-2 bg-brand-orange hover:bg-orange-500 text-white font-display font-bold text-sm px-4 py-3 rounded-2xl shadow-lg shadow-orange-500/25 transition active:scale-95">
+                        <span>🎲 Spin Menu Acak</span>
+                    </button>
+                    <a href="index.html#lokasi" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white font-semibold text-sm px-4 py-3 rounded-2xl border border-white/15 transition">
+                        <span>📍 Lokasi Outlet</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Mood Selector Bar (Konsep 3) -->
+            <div class="relative z-10 mt-5 pt-5 border-t border-white/10">
+                <div class="flex items-center justify-between mb-2.5">
+                    <span class="text-xs font-bold uppercase tracking-wider text-orange-300">✨ Rekomendasi MinDog — Lagi pengen yang gimana?</span>
+                    <button id="clear-mood-btn" onclick="clearMood()" class="hidden text-xs text-zinc-400 hover:text-white underline">Tutup rekomendasi</button>
+                </div>
+                <div id="mood-chips" class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+                    <!-- Rendered by JS -->
+                </div>
+                <div id="mood-results" class="hidden mt-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                    <!-- Rendered by JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Jump Tabs + Search -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 py-3">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+            <div id="category-tabs" class="flex gap-2 overflow-x-auto no-scrollbar py-1">
+                <!-- Rendered by JS -->
+            </div>
+            <div class="relative shrink-0 w-full md:w-64">
+                <input id="menu-search" type="search" oninput="handleSearch(this.value)" placeholder="Cari menu (cth: katsu, leci, kornet)..."
+                    class="w-full bg-white border border-zinc-200 rounded-full pl-9 pr-4 py-2 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-brand-orange/40 focus:border-brand-orange shadow-sm">
+                <span class="absolute left-3.5 top-2.5 text-zinc-400 text-xs">🔍</span>
+            </div>
+        </div>
+        <!-- Search Results Dropdown -->
+        <div id="search-results" class="hidden mt-3 bg-white rounded-2xl border border-zinc-200 p-4 shadow-lg">
+            <div class="flex items-center justify-between mb-2">
+                <span id="search-count" class="text-xs font-bold text-zinc-500 uppercase tracking-wider">Hasil Pencarian</span>
+                <button onclick="document.getElementById('menu-search').value=''; handleSearch('');" class="text-xs font-semibold text-brand-orange">Tutup</button>
+            </div>
+            <div id="search-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 max-h-72 overflow-y-auto"></div>
+        </div>
+    </section>
+
+    <!-- 3D Interactive Book Stage (Konsep 1) -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 py-2">
+        <!-- Book Controls Top -->
+        <div class="flex items-center justify-between mb-3">
+            <button id="prev-btn-top" onclick="prevPage()" class="inline-flex items-center gap-1.5 bg-white hover:bg-zinc-100 border border-zinc-200 text-zinc-800 font-bold text-xs sm:text-sm px-4 py-2 rounded-full shadow-sm transition disabled:opacity-40 disabled:cursor-not-allowed">
+                ← Sebelumnya
+            </button>
+            <div class="text-center">
+                <span id="page-indicator" class="font-display font-bold text-xs sm:text-sm text-zinc-700 bg-white px-4 py-1.5 rounded-full border border-zinc-200 shadow-sm">
+                    Halaman 1 / 10
+                </span>
+            </div>
+            <button id="next-btn-top" onclick="nextPage()" class="inline-flex items-center gap-1.5 bg-zinc-900 hover:bg-brand-orange text-white font-bold text-xs sm:text-sm px-4 py-2 rounded-full shadow-sm transition disabled:opacity-40 disabled:cursor-not-allowed">
+                Berikutnya →
+            </button>
+        </div>
+
+        <!-- Book Container -->
+        <div class="book-stage" id="book-touch-area">
+            <div id="book-spread" class="book-spread grid grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-0 items-stretch">
+                <!-- Left Page (or Single Page on Mobile) -->
+                <article id="page-left" class="book-page book-page-left rounded-3xl lg:rounded-r-none lg:rounded-l-3xl p-5 sm:p-7 min-h-[540px] flex flex-col justify-between relative overflow-hidden">
+                </article>
+
+                <!-- Right Page (Hidden on mobile single-page view, shown on lg 2-page spread) -->
+                <article id="page-right" class="hidden lg:flex book-page book-page-right rounded-r-3xl p-7 min-h-[540px] flex-col justify-between relative overflow-hidden border-l border-amber-900/10">
+                </article>
+            </div>
+        </div>
+
+        <!-- Book Controls Bottom -->
+        <div class="flex items-center justify-between mt-4">
+            <button id="prev-btn-bottom" onclick="prevPage()" class="inline-flex items-center gap-1.5 bg-white hover:bg-zinc-100 border border-zinc-200 text-zinc-800 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-full shadow-sm transition disabled:opacity-40 disabled:cursor-not-allowed">
+                ← Halaman Sebelumnya
+            </button>
+            <p class="hidden sm:block text-xs text-zinc-500">Tip: Geser layar atau gunakan tombol panah keyboard (← / →) untuk membalik halaman</p>
+            <button id="next-btn-bottom" onclick="nextPage()" class="inline-flex items-center gap-1.5 bg-zinc-900 hover:bg-brand-orange text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-full shadow-sm transition disabled:opacity-40 disabled:cursor-not-allowed">
+                Halaman Berikutnya →
+            </button>
+        </div>
+    </main>
+
+    <!-- Floating Cart Bar (Konsep 2) -->
+    <div id="floating-cart-bar" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[94%] max-w-2xl transition-all duration-300 translate-y-24 opacity-0 pointer-events-none">
+        <div class="bg-zinc-900/95 backdrop-blur-xl text-white rounded-2xl px-4 py-3 shadow-2xl border border-zinc-700/80 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <div class="bg-brand-orange text-white font-display font-black text-sm w-10 h-10 rounded-xl flex items-center justify-center shrink-0" id="float-count">0</div>
+                <div>
+                    <div class="text-xs text-zinc-400 font-medium">Estimasi Total Outlet</div>
+                    <div class="font-display font-extrabold text-base sm:text-lg text-white" id="float-total">Rp 0</div>
+                </div>
+            </div>
+            <button onclick="openCart()" class="bg-brand-orange hover:bg-orange-500 text-white font-display font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition shadow-md shrink-0">
+                Lihat & Pesan WA →
+            </button>
+        </div>
+    </div>
+
+    <!-- Variant Selection Modal -->
+    <div id="variant-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-zinc-100">
+            <div class="flex items-start justify-between gap-3 mb-4">
+                <div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-brand-orange" id="vm-category">Kategori</span>
+                    <h3 class="font-display font-black text-xl text-zinc-900" id="vm-title">Nama Menu</h3>
+                    <p class="text-xs text-zinc-500 mt-0.5" id="vm-note"></p>
+                </div>
+                <button onclick="closeVariantModal()" class="w-8 h-8 rounded-full bg-zinc-100 hover:bg-zinc-200 flex items-center justify-center text-zinc-600 font-bold">✕</button>
+            </div>
+
+            <div class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-500 mb-2">Pilih Varian / Ukuran</label>
+                    <div id="vm-variants" class="grid grid-cols-2 gap-2"></div>
+                </div>
+
+                <div id="vm-spice-wrap" class="hidden">
+                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-500 mb-2">Pilih Level Pedas</label>
+                    <div id="vm-spice-options" class="grid grid-cols-4 gap-2"></div>
+                </div>
+
+                <div id="vm-addons-wrap" class="hidden">
+                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-500 mb-2">Tambahan (Opsional)</label>
+                    <div id="vm-addons" class="space-y-2"></div>
+                </div>
+            </div>
+
+            <button onclick="confirmVariantAdd()" class="mt-6 w-full bg-brand-orange hover:bg-orange-600 text-white font-display font-bold py-3.5 rounded-2xl shadow-lg shadow-orange-500/25 transition">
+                + Tambah ke Pesanan (<span id="vm-price-preview">Rp 0</span>)
+            </button>
+        </div>
+    </div>
+
+    <!-- Cart & WhatsApp Order Drawer (Konsep 2) -->
+    <div id="cart-drawer" class="fixed inset-0 z-50 hidden justify-end bg-black/60 backdrop-blur-sm">
+        <div class="bg-white w-full max-w-md h-full flex flex-col shadow-2xl">
+            <div class="p-5 border-b border-zinc-200 flex items-center justify-between">
+                <div>
+                    <h2 class="font-display font-black text-xl text-zinc-900">Catatan Pesananmu</h2>
+                    <p class="text-xs text-zinc-500">Harga resmi outlet NDOG! Official Surabaya</p>
+                </div>
+                <button onclick="closeCart()" class="w-9 h-9 rounded-full bg-zinc-100 hover:bg-zinc-200 flex items-center justify-center font-bold text-zinc-700">✕</button>
+            </div>
+
+            <div class="flex-1 overflow-y-auto p-5 space-y-4">
+                <!-- Dine in / Takeaway Toggle -->
+                <div class="bg-zinc-100 p-1 rounded-2xl grid grid-cols-2 gap-1">
+                    <button id="type-dinein" onclick="setOrderType('Dine-in')" class="py-2 rounded-xl text-xs font-bold bg-white text-zinc-900 shadow-sm transition">🍽️ Dine-in (Makan di Tempat)</button>
+                    <button id="type-takeaway" onclick="setOrderType('Takeaway')" class="py-2 rounded-xl text-xs font-bold text-zinc-600 transition">🥡 Takeaway (Bawa Pulang)</button>
+                </div>
+
+                <!-- Customer Info -->
+                <div class="grid grid-cols-2 gap-2.5">
+                    <input id="cust-name" type="text" placeholder="Nama kamu..." class="col-span-2 sm:col-span-1 bg-zinc-50 border border-zinc-200 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-brand-orange">
+                    <input id="cust-table" type="text" placeholder="No. Meja / Jam Ambil" class="col-span-2 sm:col-span-1 bg-zinc-50 border border-zinc-200 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-brand-orange">
+                </div>
+
+                <!-- Cart Items -->
+                <div id="cart-items-list" class="space-y-2.5"></div>
+
+                <!-- Note -->
+                <div>
+                    <label class="block text-xs font-bold text-zinc-500 mb-1">Catatan Tambahan (Opsional)</label>
+                    <textarea id="cust-note" rows="2" placeholder="Contoh: sambal dipisah, es sedikit, dll..." class="w-full bg-zinc-50 border border-zinc-200 rounded-xl px-3.5 py-2 text-sm focus:outline-none focus:border-brand-orange"></textarea>
+                </div>
+            </div>
+
+            <div class="p-5 border-t border-zinc-200 bg-zinc-50 space-y-3">
+                <div class="flex items-center justify-between">
+                    <span class="text-sm font-semibold text-zinc-600">Estimasi Total</span>
+                    <span id="drawer-total" class="font-display font-black text-2xl text-zinc-900">Rp 0</span>
+                </div>
+                <div class="flex gap-2">
+                    <button onclick="clearCart()" class="px-4 py-3.5 rounded-2xl border border-zinc-300 text-xs font-bold text-zinc-600 hover:bg-zinc-200 transition">Kosongkan</button>
+                    <button onclick="checkoutWhatsApp()" class="flex-1 bg-[#25D366] hover:bg-[#1fb857] text-white font-display font-bold text-sm py-3.5 rounded-2xl shadow-lg transition flex items-center justify-center gap-2">
+                        <span>💬 Kirim Pesanan ke WhatsApp</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="max-w-7xl mx-auto px-4 sm:px-6 pt-8 pb-6 text-center text-xs text-zinc-500">
+        <p>© 2026 <strong class="text-zinc-800">NDOG! Official (Sego Ndog! Surabaya)</strong> • Jl. Tenggilis Mejoyo Selatan No.23, Surabaya • WhatsApp: 0851-3425-2310</p>
+    </footer>
+
+    <script>
+        const WHATSAPP_NUMBER = '6285134252310';
+
+        // Complete Official Outlet Menu Data from "Buku menu sego ndog new.pdf"
+        const MENU_PAGES = [
+            {
+                id: 'cover',
+                tab: 'Cover',
+                title: 'NDOG! OFFICIAL',
+                subtitle: 'Buku Menu Resmi Outlet Surabaya • Open Daily 07:00 – 00:00',
+                badge: 'Halaman 1 • Sampul',
+                isCover: true,
+                image: 'assets/sego_ndog_krispi.jpg',
+                highlights: [
+                    { name: 'Sego Ndog Ori', desc: 'Menu ikonik sejak hari pertama, kriuknya nagih!', page: 1 },
+                    { name: 'Sego Ndog Isian', desc: 'Kornet, Kekian, Nugget, Tahu Baso & Pete', page: 1 },
+                    { name: 'Spagetti Bolognese', desc: 'Single 12k / Double 17k, pas buat nugas', page: 4 },
+                    { name: 'Nasi Katsu Ricebowl', desc: 'Mentai, Lava, Nanban, Matah, Bawang 20k', page: 6 }
+                ]
+            },
+            {
+                id: 'sego-ndog',
+                tab: 'Sego Ndog!',
+                title: 'SEGO NDOG!',
+                subtitle: 'Pilihan Telur Biasa atau Krispi + Nasi Hangat + Sambal Bawang',
+                badge: 'Halaman 2 • Signature',
+                image: 'assets/sego_ndog.jpg',
+                items: [
+                    { id: 'sn-ori', name: 'Sego Ndog Original', best: true, variants: [{ label: 'Biasa', price: 12000 }, { label: 'Krispi', price: 15000 }] },
+                    { id: 'sn-kekian-ayam', name: 'Sego Ndog Isi Kekian Ayam', variants: [{ label: 'Biasa', price: 17000 }, { label: 'Krispi', price: 20000 }] },
+                    { id: 'sn-kekian-udang', name: 'Sego Ndog Isi Kekian Udang', variants: [{ label: 'Biasa', price: 17000 }, { label: 'Krispi', price: 20000 }] },
+                    { id: 'sn-kornet', name: 'Sego Ndog Isi Kornet', best: true, variants: [{ label: 'Biasa', price: 17000 }, { label: 'Krispi', price: 20000 }] },
+                    { id: 'sn-nugget', name: 'Sego Ndog Isi Nugget', variants: [{ label: 'Biasa', price: 17000 }, { label: 'Krispi', price: 20000 }] },
+                    { id: 'sn-taso', name: 'Sego Ndog Isi Tahu Baso', variants: [{ label: 'Biasa', price: 17000 }, { label: 'Krispi', price: 20000 }] },
+                    { id: 'sn-pete', name: 'Sego Ndog Isi Pete', variants: [{ label: 'Biasa', price: 17000 }, { label: 'Krispi', price: 20000 }] },
+                    { id: 'sn-jumbo', name: 'Sego Ndog Jumbo', variants: [{ label: 'Biasa', price: 17000 }, { label: 'Krispi', price: 20000 }] },
+                    { id: 'sn-ceplok', name: 'Sego Ndog Ceplok', variants: [{ label: 'Biasa', price: 12000 }, { label: 'Krispi', price: 15000 }] },
+                    { id: 'sn-bakar', name: 'BARU! Sego Ndog Bakar + Nasi Daun Jeruk', best: true, note: 'Pilih Ceplok atau Dadar', variants: [{ label: 'Ceplok', price: 16000 }, { label: 'Dadar', price: 16000 }] }
+                ]
+            },
+            {
+                id: 'snack',
+                tab: 'Snack',
+                title: 'SNACK & CAMILAN',
+                subtitle: 'Teman nongkrong & nugas di Tenggilis Ubaya',
+                badge: 'Halaman 3 • Snack',
+                image: 'assets/snack_spagetti.jpg',
+                items: [
+                    { id: 's-mix-keju', name: 'Mix 3 Ayam Keju + 2 Siomay Goreng', best: true, variants: [{ label: 'Reguler', price: 15000 }] },
+                    { id: 's-enoki', name: 'Enoki Krispi Jumbo', best: true, variants: [{ label: 'Jumbo', price: 15000 }] },
+                    { id: 's-platter', name: 'Mix Platter (Nugget, Kekian, Taso)', variants: [{ label: 'Porsi', price: 20000 }] },
+                    { id: 's-siomay', name: 'Siomay Goreng 5 Pcs + Saus Bangkok', variants: [{ label: '5 Pcs', price: 19000 }] },
+                    { id: 's-ayam-keju', name: 'Ayam Keju 5 Pcs + Saus Bangkok', variants: [{ label: '5 Pcs', price: 15000 }] },
+                    { id: 's-kekian-ayam', name: 'Kekian Ayam Full', variants: [{ label: 'Porsi', price: 21000 }] },
+                    { id: 's-kanzler', name: 'Nugget Kanzler 4 Pcs', variants: [{ label: '4 Pcs', price: 17000 }] }
+                ]
+            },
+            {
+                id: 'indomie-popcorn',
+                tab: 'Indomie & Popcorn',
+                title: 'INDOMIE & AYAM POPCORN!',
+                subtitle: 'Indomie pilih Level 0, 1, 3, 5 • Ayam Popcorn bisa tambah Telur/Nasi Daun Jeruk',
+                badge: 'Halaman 4 • Pedas & Crispy',
+                image: 'assets/indomie_mihot.jpg',
+                items: [
+                    { id: 'im-ori', name: 'Indomie Hot Ori', best: true, spiceLevels: ['Level 0', 'Level 1', 'Level 3', 'Level 5'], variants: [{ label: '1 Porsi', price: 10000 }] },
+                    { id: 'im-double', name: 'Indomie Hot Double', spiceLevels: ['Level 0', 'Level 1', 'Level 3', 'Level 5'], variants: [{ label: 'Double', price: 15000 }] },
+                    { id: 'im-triple', name: 'Indomie Hot Triple', spiceLevels: ['Level 0', 'Level 1', 'Level 3', 'Level 5'], variants: [{ label: 'Triple', price: 20000 }] },
+                    { id: 'im-telur-nasi', name: 'Indomie Telur + Nasi', best: true, spiceLevels: ['Level 0', 'Level 1', 'Level 3', 'Level 5'], variants: [{ label: 'Komplit', price: 20000 }] },
+                    { id: 'ap-ori', name: 'Nasi Ayam Pop Corn', addons: [{ label: '+Telur', price: 3000 }, { label: '+Nasi Daun Jeruk', price: 2000 }], variants: [{ label: 'Original', price: 15000 }] },
+                    { id: 'ap-matah', name: 'Nasi + Ayam Pop Corn + Sambal Matah', addons: [{ label: '+Telur', price: 3000 }, { label: '+Nasi Daun Jeruk', price: 2000 }], variants: [{ label: 'Sambal Matah', price: 18000 }] },
+                    { id: 'ap-bawang', name: 'Nasi + Ayam Pop Corn + Sambel Bawang', addons: [{ label: '+Telur', price: 3000 }, { label: '+Nasi Daun Jeruk', price: 2000 }], variants: [{ label: 'Sambel Bawang', price: 18000 }] },
+                    { id: 'ap-mentai', name: 'Nasi + Ayam Pop Corn + Saus Mentai', best: true, addons: [{ label: '+Telur', price: 3000 }, { label: '+Nasi Daun Jeruk', price: 2000 }], variants: [{ label: 'Saus Mentai', price: 18000 }] },
+                    { id: 'ap-lava', name: 'Nasi + Ayam Pop Corn + Saus Lava Pedas', addons: [{ label: '+Telur', price: 3000 }, { label: '+Nasi Daun Jeruk', price: 2000 }], variants: [{ label: 'Saus Lava', price: 18000 }] }
+                ]
+            },
+            {
+                id: 'dimsum-spagetti',
+                tab: 'Dimsum & Spagetti',
+                title: 'DIMSUM MENTAI & SPAGETTI!',
+                subtitle: 'Dimsum lumer dengan saus mentai spesial & Spagetti Bolognese hangat',
+                badge: 'Halaman 5 • Favorit',
+                items: [
+                    { id: 'dm-4', name: 'Dimsum Mentai Isi 4 Pcs', addons: [{ label: '+Chili Oil', price: 2000 }], variants: [{ label: '4 Pcs', price: 17000 }] },
+                    { id: 'dm-6', name: 'Dimsum Mentai Isi 6 Pcs', best: true, addons: [{ label: '+Chili Oil', price: 2000 }], variants: [{ label: '6 Pcs', price: 23000 }] },
+                    { id: 'dm-8', name: 'Dimsum Mentai Isi 8 Pcs', addons: [{ label: '+Chili Oil', price: 2000 }], variants: [{ label: '8 Pcs', price: 31000 }] },
+                    { id: 'dm-ori', name: 'Dimsum Ori 4 Pcs + Saus Bangkok', addons: [{ label: '+Chili Oil', price: 2000 }], variants: [{ label: '4 Pcs', price: 15000 }] },
+                    { id: 'sp-single', name: 'Spagetti Saus Bolognese Single', variants: [{ label: 'Single', price: 12000 }] },
+                    { id: 'sp-double', name: 'Spagetti Saus Bolognese Double', variants: [{ label: 'Double', price: 17000 }] }
+                ]
+            },
+            {
+                id: 'gohyong-extra',
+                tab: 'Goh Yong & Extra',
+                title: 'GOH YONG, KEKIAN & EXTRA',
+                subtitle: 'Goh Yong Krispi full daging & aneka tambahan favorit',
+                badge: 'Halaman 6 • Lauk & Extra',
+                items: [
+                    { id: 'gy-ayam', name: 'Goh Yong Full Ayam Krispi', variants: [{ label: 'Tanpa Nasi', price: 22000 }, { label: '+ Nasi', price: 26000 }] },
+                    { id: 'gy-udang', name: 'Goh Yong Full Udang Krispi', variants: [{ label: 'Tanpa Nasi', price: 25000 }, { label: '+ Nasi', price: 30000 }] },
+                    { id: 'kk-udang-biasa', name: 'Kekian Full Udang Biasa', variants: [{ label: 'Tanpa Nasi', price: 21000 }, { label: '+ Nasi Lalapan', price: 25000 }] },
+                    { id: 'kk-udang-krispi', name: 'Kekian Full Udang Krispi', variants: [{ label: 'Tanpa Nasi', price: 25000 }, { label: '+ Nasi Lalapan', price: 29000 }] },
+                    { id: 'tb-ori', name: 'Tahu Baso Original 8 Pcs', variants: [{ label: '8 Pcs', price: 21000 }] },
+                    { id: 'tb-kukus', name: 'Tahu Baso Kukus 8 Pcs', variants: [{ label: '8 Pcs', price: 21000 }] },
+                    { id: 'ex-nasi', name: 'Extra Nasi Putih', variants: [{ label: '1 Porsi', price: 5000 }] },
+                    { id: 'ex-ndj', name: 'Extra Nasi Daun Jeruk', variants: [{ label: '1 Porsi', price: 7000 }] },
+                    { id: 'ex-sambal', name: 'Extra Sambal Bawang', variants: [{ label: '1 Cup', price: 7000 }] },
+                    { id: 'ex-kol', name: 'Extra Kol Goreng', variants: [{ label: '1 Porsi', price: 6000 }] },
+                    { id: 'ex-bayam', name: 'Extra Bayam Krispi', variants: [{ label: '1 Porsi', price: 6000 }] },
+                    { id: 'ex-telur', name: 'Extra Telur / Telur Isian', variants: [{ label: 'Telur', price: 6000 }, { label: 'Telur Isian', price: 10000 }] },
+                    { id: 'ex-isian', name: 'Tambah Isian / Kerupuk / Kecap', variants: [{ label: 'Tambah Isian', price: 4000 }, { label: 'Kerupuk Udang Finna', price: 2000 }, { label: 'Kecap Manis', price: 1000 }] }
+                ]
+            },
+            {
+                id: 'mindog-katsu',
+                tab: 'MinDog & Katsu',
+                title: 'MINDOG & KATSU RICEBOWL',
+                subtitle: 'Gomindog, Mindog Takeaway & Ayam Katsu Ricebowl Juara',
+                badge: 'Halaman 7 • Ricebowl & MinDog',
+                items: [
+                    { id: 'md-gomindog-ori', name: 'Gomindog Ori', variants: [{ label: 'Reguler', price: 18000 }] },
+                    { id: 'md-gomindog-isi', name: 'Gomindog Isi', variants: [{ label: 'Isi Spesial', price: 22000 }] },
+                    { id: 'md-mihot', name: 'Mihot Aja (Takeaway)', variants: [{ label: 'Takeaway', price: 12000 }] },
+                    { id: 'md-hot-ori', name: 'Mindog Hot Ori (Takeaway)', variants: [{ label: 'Takeaway', price: 15000 }] },
+                    { id: 'md-hot-isi', name: 'Mindog Hot Isi (Takeaway)', variants: [{ label: 'Takeaway', price: 18000 }] },
+                    { id: 'kt-mentai', name: 'Nasi Ayam Katsu + Saus Mentai', best: true, variants: [{ label: 'Ricebowl', price: 20000 }] },
+                    { id: 'kt-lava', name: 'Nasi Ayam Katsu + Saus Lava', variants: [{ label: 'Ricebowl', price: 20000 }] },
+                    { id: 'kt-nanban', name: 'Nasi Ayam Katsu + Saus Nanban', variants: [{ label: 'Ricebowl', price: 20000 }] },
+                    { id: 'kt-matah', name: 'Nasi Ayam Katsu + Sambal Matah', variants: [{ label: 'Ricebowl', price: 20000 }] },
+                    { id: 'kt-bawang', name: 'Nasi Ayam Katsu + Sambal Bawang', variants: [{ label: 'Ricebowl', price: 20000 }] },
+                    { id: 'kt-duo', name: 'Duo Katsu Rice Bowl (Paket Hemat)', best: true, variants: [{ label: '2 Bowl', price: 38000 }] }
+                ]
+            },
+            {
+                id: 'esteh-buah',
+                tab: 'Es Teh S.O.L.O',
+                title: 'ES TEH S.O.L.O — TEH & BUAH',
+                subtitle: 'Tenggilis Mejoyo • Pilih ukuran Reguler atau Jumbo',
+                badge: 'Halaman 8 • Minuman Segar',
+                image: 'assets/es_teh_solo.jpg',
+                items: [
+                    { id: 'et-ori', name: 'Es Teh Original', best: true, variants: [{ label: 'Reguler', price: 3000 }, { label: 'Jumbo', price: 5000 }] },
+                    { id: 'et-black', name: 'Es Black Tea', variants: [{ label: 'Reguler', price: 5000 }, { label: 'Jumbo', price: 8000 }] },
+                    { id: 'et-vanilla', name: 'Es Vanilla Tea', variants: [{ label: 'Reguler', price: 5000 }, { label: 'Jumbo', price: 8000 }] },
+                    { id: 'et-kampoel', name: 'Es Teh Kampoel', variants: [{ label: 'Reguler', price: 5000 }, { label: 'Jumbo', price: 8000 }] },
+                    { id: 'et-jasmine', name: 'Es Teh Jasmine', variants: [{ label: 'Reguler', price: 5000 }, { label: 'Jumbo', price: 8000 }] },
+                    { id: 'et-lemon', name: 'Es Teh Lemon', variants: [{ label: 'Reguler', price: 6000 }, { label: 'Jumbo', price: 9000 }] },
+                    { id: 'et-grapefruit', name: 'Es Teh Grapefruit', best: true, variants: [{ label: 'Reguler', price: 10000 }, { label: 'Jumbo', price: 13000 }] },
+                    { id: 'et-passion', name: 'Es Teh Passion Fruit', best: true, variants: [{ label: 'Reguler', price: 10000 }, { label: 'Jumbo', price: 13000 }] },
+                    { id: 'et-leci', name: 'Es Teh Leci', best: true, variants: [{ label: 'Reguler', price: 10000 }, { label: 'Jumbo', price: 13000 }] },
+                    { id: 'et-strawberry', name: 'Es Teh Strawberry', best: true, variants: [{ label: 'Reguler', price: 10000 }, { label: 'Jumbo', price: 13000 }] },
+                    { id: 'et-nanas', name: 'Es Teh Nanas', best: true, variants: [{ label: 'Reguler', price: 10000 }, { label: 'Jumbo', price: 13000 }] },
+                    { id: 'et-blackcurrant', name: 'Es Teh Blackcurrant / Greenapple / Honey', variants: [{ label: 'Reguler', price: 10000 }, { label: 'Jumbo', price: 13000 }] },
+                    { id: 'et-fruit-other', name: 'Es Teh Kiwi / Mango / Melon / Pulpy Orange / Blueberry', variants: [{ label: 'Reguler', price: 10000 }, { label: 'Jumbo', price: 13000 }] }
+                ]
+            },
+            {
+                id: 'esteh-creamy',
+                tab: 'Creamy & Matcha',
+                title: 'ES TEH S.O.L.O — CREAMY & MILK',
+                subtitle: 'Varian susu, coklat, Thai Tea, hingga Red Velvet favorit',
+                badge: 'Halaman 9 • Creamy Series',
+                items: [
+                    { id: 'ec-thai', name: 'Es Thai Tea', variants: [{ label: 'Reguler', price: 7000 }, { label: 'Jumbo', price: 10000 }] },
+                    { id: 'ec-coklat', name: 'Es Teh Coklat', variants: [{ label: 'Reguler', price: 8000 }, { label: 'Jumbo', price: 11000 }] },
+                    { id: 'ec-milo', name: 'Es Teh Milo', variants: [{ label: 'Reguler', price: 8000 }, { label: 'Jumbo', price: 11000 }] },
+                    { id: 'ec-chocomalt', name: 'Es Chocomalt', variants: [{ label: 'Reguler', price: 8000 }, { label: 'Jumbo', price: 11000 }] },
+                    { id: 'ec-redvelvet', name: 'Es Red Velvet', best: true, variants: [{ label: 'Reguler', price: 8000 }, { label: 'Jumbo', price: 11000 }] },
+                    { id: 'ec-taro', name: 'Es Taro', variants: [{ label: 'Reguler', price: 8000 }, { label: 'Jumbo', price: 11000 }] },
+                    { id: 'ec-milktea', name: 'Es Milk Tea', variants: [{ label: 'Reguler', price: 8000 }, { label: 'Jumbo', price: 11000 }] },
+                    { id: 'ec-tarik', name: 'Es Teh Tarik', best: true, variants: [{ label: 'Reguler', price: 8000 }, { label: 'Jumbo', price: 11000 }] },
+                    { id: 'ec-matcha', name: 'Es Matcha', variants: [{ label: 'Reguler', price: 10000 }, { label: 'Jumbo', price: 13000 }] }
+                ]
+            },
+            {
+                id: 'esteh-yogurt',
+                tab: 'Yogurt Series',
+                title: 'ES TEH S.O.L.O — YOGURT SERIES',
+                subtitle: 'Perpaduan teh segar & yogurt asam-manis bikin melek',
+                badge: 'Halaman 10 • Yogurt Series',
+                items: [
+                    { id: 'ey-ori', name: 'Es Teh Yogurt', best: true, variants: [{ label: 'Reguler', price: 6000 }, { label: 'Jumbo', price: 9000 }] },
+                    { id: 'ey-classic', name: 'Es Black / Vanilla / Kampoel / Jasmine Yogurt', variants: [{ label: 'Reguler', price: 8000 }, { label: 'Jumbo', price: 11000 }] },
+                    { id: 'ey-lemon', name: 'Es Lemon Yogurt', variants: [{ label: 'Reguler', price: 10000 }, { label: 'Jumbo', price: 13000 }] },
+                    { id: 'ey-grapefruit', name: 'Es Grapefruit Yogurt', best: true, variants: [{ label: 'Reguler', price: 10000 }, { label: 'Jumbo', price: 13000 }] },
+                    { id: 'ey-passion', name: 'Es Passion Fruit Yogurt', best: true, variants: [{ label: 'Reguler', price: 10000 }, { label: 'Jumbo', price: 13000 }] },
+                    { id: 'ey-leci', name: 'Es Leci Yogurt', best: true, variants: [{ label: 'Reguler', price: 10000 }, { label: 'Jumbo', price: 13000 }] },
+                    { id: 'ey-strawberry', name: 'Es Strawberry Yogurt', best: true, variants: [{ label: 'Reguler', price: 10000 }, { label: 'Jumbo', price: 13000 }] },
+                    { id: 'ey-nanas', name: 'Es Nanas Yogurt', best: true, variants: [{ label: 'Reguler', price: 10000 }, { label: 'Jumbo', price: 13000 }] },
+                    { id: 'ey-fruit-other', name: 'Es Blackcurrant / Greenapple / Honey / Kiwi / Mango / Melon / Pulpy Orange / Blueberry Yogurt', variants: [{ label: 'Reguler', price: 10000 }, { label: 'Jumbo', price: 13000 }] },
+                    { id: 'ey-matcha', name: 'Es Matcha Yogurt', variants: [{ label: 'Reguler', price: 13000 }, { label: 'Jumbo', price: 16000 }] }
+                ]
+            }
+        ];
+
+        // Mood Recommendations (Konsep 3)
+        const MOODS = [
+            {
+                id: 'hemat',
+                label: '💸 Hemat Anak Kos',
+                picks: ['sn-ori', 'im-ori', 'sp-single', 'ap-ori', 'et-ori']
+            },
+            {
+                id: 'monster',
+                label: '🦖 Porsi Monster Kenyang Pol',
+                picks: ['sn-jumbo', 'im-triple', 'kt-duo', 'gy-udang', 'sn-kornet']
+            },
+            {
+                id: 'pedas',
+                label: '🔥 Pedas Meledak',
+                picks: ['im-telur-nasi', 'ap-lava', 'kt-bawang', 'kt-lava', 'md-hot-isi']
+            },
+            {
+                id: 'nugas',
+                label: '🍿 Cemilan Nugas',
+                picks: ['s-mix-keju', 's-enoki', 'dm-6', 's-platter', 'sp-double']
+            },
+            {
+                id: 'seger',
+                label: '🧊 Seger-Seger',
+                picks: ['ey-ori', 'ec-redvelvet', 'ec-tarik', 'et-leci', 'ey-strawberry']
+            }
+        ];
+
+        let currentPage = 0;
+        let highlightedItemId = null;
+        let activeMoodId = null;
+        let orderType = 'Dine-in';
+        let cart = [];
+
+        // Variant modal state
+        let modalItem = null;
+        let modalPageIdx = 0;
+        let selectedVariantIdx = 0;
+        let selectedSpice = null;
+        let selectedAddons = new Set();
+
+        const isDesktop = () => window.innerWidth >= 1024;
+        const formatRp = (n) => 'Rp ' + Number(n).toLocaleString('id-ID');
+
+        function findItemById(id) {
+            for (let p = 0; p < MENU_PAGES.length; p++) {
+                const items = MENU_PAGES[p].items || [];
+                const found = items.find(i => i.id === id);
+                if (found) return { item: found, pageIdx: p };
+            }
+            return null;
+        }
+
+        function renderCategoryTabs() {
+            const container = document.getElementById('category-tabs');
+            container.innerHTML = MENU_PAGES.map((p, idx) => {
+                const isActive = isDesktop()
+                    ? (idx === Math.floor(currentPage / 2) * 2 || idx === Math.floor(currentPage / 2) * 2 + 1)
+                    : idx === currentPage;
+                return `<button onclick="goToPage(${idx})" class="shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition ${isActive ? 'bg-brand-orange text-white shadow-sm' : 'bg-white text-zinc-600 border border-zinc-200 hover:border-brand-orange'}">${p.tab}</button>`;
+            }).join('');
+        }
+
+        function renderMoodChips() {
+            const container = document.getElementById('mood-chips');
+            container.innerHTML = MOODS.map(m => `
+                <button onclick="selectMood('${m.id}')" class="shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold border transition ${activeMoodId === m.id ? 'bg-brand-orange border-brand-orange text-white shadow-md' : 'bg-white/10 border-white/15 text-zinc-200 hover:bg-white/20'}">
+                    ${m.label}
+                </button>
+            `).join('');
+        }
+
+        function selectMood(moodId) {
+            activeMoodId = activeMoodId === moodId ? null : moodId;
+            renderMoodChips();
+            const resultsEl = document.getElementById('mood-results');
+            const clearBtn = document.getElementById('clear-mood-btn');
+            if (!activeMoodId) {
+                resultsEl.classList.add('hidden');
+                clearBtn.classList.add('hidden');
+                return;
+            }
+            const mood = MOODS.find(m => m.id === activeMoodId);
+            clearBtn.classList.remove('hidden');
+            resultsEl.classList.remove('hidden');
+            resultsEl.innerHTML = mood.picks.map(id => {
+                const res = findItemById(id);
+                if (!res) return '';
+                const { item, pageIdx } = res;
+                const minPrice = Math.min(...item.variants.map(v => v.price));
+                return `
+                    <div class="bg-white/10 border border-white/15 rounded-2xl p-3 flex items-center justify-between gap-3">
+                        <div class="min-w-0">
+                            <div class="font-display font-bold text-sm text-white truncate">${item.name}</div>
+                            <div class="text-xs text-orange-300 font-semibold">Mulai ${formatRp(minPrice)} • ${MENU_PAGES[pageIdx].tab}</div>
+                        </div>
+                        <div class="flex items-center gap-1.5 shrink-0">
+                            <button onclick="jumpAndHighlight(${pageIdx}, '${item.id}')" class="bg-white/15 hover:bg-white/25 text-white text-[11px] font-bold px-2.5 py-1.5 rounded-lg transition">Lihat</button>
+                            <button onclick="quickChoose('${item.id}')" class="bg-brand-orange hover:bg-orange-500 text-white text-[11px] font-bold px-2.5 py-1.5 rounded-lg transition">+ Pilih</button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function clearMood() {
+            activeMoodId = null;
+            renderMoodChips();
+            document.getElementById('mood-results').classList.add('hidden');
+            document.getElementById('clear-mood-btn').classList.add('hidden');
+        }
+
+        function spinRandomMenu() {
+            const allItems = [];
+            MENU_PAGES.forEach((p, pageIdx) => {
+                (p.items || []).forEach(item => allItems.push({ item, pageIdx }));
+            });
+            const pick = allItems[Math.floor(Math.random() * allItems.length)];
+            jumpAndHighlight(pick.pageIdx, pick.item.id);
+        }
+
+        function jumpAndHighlight(pageIdx, itemId) {
+            highlightedItemId = itemId;
+            goToPage(pageIdx);
+            setTimeout(() => {
+                const el = document.getElementById('menu-item-' + itemId);
+                if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }, 180);
+        }
+
+        function renderPageContent(pageIdx) {
+            const page = MENU_PAGES[pageIdx];
+            if (!page) {
+                return `
+                    <div class="h-full flex flex-col items-center justify-center text-center py-12">
+                        <img src="assets/logo.png" alt="Logo NDOG" class="w-20 h-20 rounded-2xl shadow-md mb-4">
+                        <h3 class="font-display font-black text-2xl text-zinc-900">Terima Kasih Sudah Berkunjung!</h3>
+                        <p class="text-sm text-zinc-600 max-w-sm mt-2">Order banyak untuk acara kampus, kantor, atau komunitas? Hubungi WhatsApp resmi kami di <strong>0851-3425-2310</strong>.</p>
+                        <button onclick="openCart()" class="mt-5 bg-brand-orange text-white font-display font-bold text-sm px-5 py-3 rounded-2xl shadow-md">Cek Catatan Pesanan</button>
+                    </div>
+                `;
+            }
+
+            if (page.isCover) {
+                return `
+                    <div class="flex flex-col h-full justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-[11px] font-bold uppercase tracking-widest text-brand-orange bg-orange-100 px-3 py-1 rounded-full">${page.badge}</span>
+                                <span class="text-xs font-bold text-zinc-500">Surabaya • Sejak 2022</span>
+                            </div>
+                            <div class="relative rounded-2xl overflow-hidden mb-5 aspect-[16/9] shadow-md">
+                                <img src="${page.image}" alt="Sego Ndog Krispi" class="w-full h-full object-cover">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent flex items-end p-4">
+                                    <div class="text-white">
+                                        <div class="font-display font-black text-2xl sm:text-3xl tracking-tight">NDOG! OFFICIAL</div>
+                                        <div class="text-xs text-orange-200 font-medium">${page.subtitle}</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <h2 class="font-display font-extrabold text-sm uppercase tracking-wider text-zinc-500 mb-2.5">⭐ Rekomendasi Wajib Coba</h2>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                ${page.highlights.map(h => `
+                                    <button onclick="goToPage(${h.page})" class="text-left bg-white hover:bg-orange-50 border border-orange-200/70 rounded-2xl p-3 transition shadow-sm">
+                                        <div class="font-display font-bold text-sm text-zinc-900">${h.name}</div>
+                                        <div class="text-xs text-zinc-500 mt-0.5">${h.desc}</div>
+                                    </button>
+                                `).join('')}
+                            </div>
+                        </div>
+                        <div class="mt-5 pt-3 border-t border-amber-900/10 flex items-center justify-between text-xs text-zinc-500">
+                            <span>Jl. Tenggilis Mejoyo Selatan No.23, Surabaya</span>
+                            <button onclick="nextPage()" class="font-bold text-brand-orange hover:underline">Buka Menu →</button>
+                        </div>
+                    </div>
+                `;
+            }
+
+            const itemsHtml = page.items.map(item => {
+                const pricesText = item.variants.length > 1
+                    ? item.variants.map(v => `${v.label} ${v.price / 1000}k`).join(' / ')
+                    : formatRp(item.variants[0].price);
+                const isHighlighted = highlightedItemId === item.id;
+                return `
+                    <div id="menu-item-${item.id}" class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-white/80 hover:bg-white border border-amber-900/10 transition ${isHighlighted ? 'item-highlight' : ''}">
+                        <div class="min-w-0">
+                            <div class="flex items-center gap-1.5 flex-wrap">
+                                <span class="font-display font-bold text-sm text-zinc-900">${item.name}</span>
+                                ${item.best ? '<span class="bg-orange-100 text-brand-orange text-[10px] font-extrabold px-2 py-0.5 rounded-full">BEST SELLER</span>' : ''}
+                            </div>
+                            <div class="text-xs font-bold text-brand-orange mt-0.5">${pricesText}</div>
+                            ${item.note ? `<div class="text-[11px] text-zinc-500">${item.note}</div>` : ''}
+                        </div>
+                        <button onclick="quickChoose('${item.id}')" class="shrink-0 bg-zinc-900 hover:bg-brand-orange text-white text-xs font-bold px-3 py-2 rounded-xl transition active:scale-95">
+                            + Pilih
+                        </button>
+                    </div>
+                `;
+            }).join('');
+
+            return `
+                <div class="flex flex-col h-full">
+                    <div class="flex items-start justify-between gap-3 mb-4 pb-3 border-b border-amber-900/10">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-widest text-brand-orange">${page.badge}</span>
+                            <h2 class="font-display font-black text-xl sm:text-2xl text-zinc-900 mt-0.5">${page.title}</h2>
+                            <p class="text-xs text-zinc-500 mt-0.5">${page.subtitle}</p>
+                        </div>
+                        ${page.image ? `<img src="${page.image}" alt="${page.title}" class="w-14 h-14 rounded-2xl object-cover shadow-sm shrink-0 border border-white">` : ''}
+                    </div>
+                    <div class="space-y-2 flex-1">
+                        ${itemsHtml}
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-amber-900/10 flex items-center justify-between text-[11px] text-zinc-400 font-semibold">
+                        <span>NDOG! Official • Harga Resmi Outlet</span>
+                        <span>Hal. ${pageIdx + 1}</span>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderBook(direction = null) {
+            const spread = document.getElementById('book-spread');
+            if (direction === 'next') spread.classList.add('flip-next');
+            if (direction === 'prev') spread.classList.add('flip-prev');
+
+            setTimeout(() => {
+                const desktop = isDesktop();
+                const leftIdx = desktop ? Math.floor(currentPage / 2) * 2 : currentPage;
+                const rightIdx = leftIdx + 1;
+
+                document.getElementById('page-left').innerHTML = renderPageContent(leftIdx);
+                if (desktop) {
+                    document.getElementById('page-right').innerHTML = renderPageContent(rightIdx);
+                }
+
+                const indicatorText = desktop
+                    ? `Halaman ${leftIdx + 1}–${Math.min(rightIdx + 1, MENU_PAGES.length)} / ${MENU_PAGES.length}`
+                    : `Halaman ${currentPage + 1} / ${MENU_PAGES.length}`;
+                document.getElementById('page-indicator').textContent = indicatorText;
+
+                const atStart = leftIdx === 0;
+                const atEnd = desktop ? (rightIdx >= MENU_PAGES.length - 1) : (currentPage >= MENU_PAGES.length - 1);
+                ['prev-btn-top', 'prev-btn-bottom'].forEach(id => document.getElementById(id).disabled = atStart);
+                ['next-btn-top', 'next-btn-bottom'].forEach(id => document.getElementById(id).disabled = atEnd);
+
+                renderCategoryTabs();
+                spread.classList.remove('flip-next', 'flip-prev');
+            }, direction ? 160 : 0);
+        }
+
+        function goToPage(idx) {
+            const prev = currentPage;
+            currentPage = Math.max(0, Math.min(MENU_PAGES.length - 1, idx));
+            const dir = currentPage > prev ? 'next' : (currentPage < prev ? 'prev' : null);
+            renderBook(dir);
+        }
+
+        function nextPage() {
+            const step = isDesktop() ? 2 : 1;
+            const target = isDesktop() ? Math.floor(currentPage / 2) * 2 + step : currentPage + step;
+            if (target < MENU_PAGES.length) goToPage(target);
+        }
+
+        function prevPage() {
+            const step = isDesktop() ? 2 : 1;
+            const target = isDesktop() ? Math.max(0, Math.floor(currentPage / 2) * 2 - step) : Math.max(0, currentPage - step);
+            goToPage(target);
+        }
+
+        // Search
+        function handleSearch(query) {
+            const q = query.trim().toLowerCase();
+            const box = document.getElementById('search-results');
+            const list = document.getElementById('search-list');
+            if (!q) {
+                box.classList.add('hidden');
+                return;
+            }
+            const matches = [];
+            MENU_PAGES.forEach((p, pageIdx) => {
+                (p.items || []).forEach(item => {
+                    if (item.name.toLowerCase().includes(q) || p.title.toLowerCase().includes(q)) {
+                        matches.push({ item, pageIdx, tab: p.tab });
+                    }
+                });
+            });
+            box.classList.remove('hidden');
+            document.getElementById('search-count').textContent = `${matches.length} Menu Ditemukan`;
+            if (matches.length === 0) {
+                list.innerHTML = `<p class="text-xs text-zinc-500 col-span-full py-2">Tidak ada menu yang cocok dengan "${query}".</p>`;
+                return;
+            }
+            list.innerHTML = matches.map(({ item, pageIdx, tab }) => {
+                const minPrice = Math.min(...item.variants.map(v => v.price));
+                return `
+                    <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl border border-zinc-200 bg-zinc-50">
+                        <div class="min-w-0">
+                            <div class="font-bold text-xs text-zinc-900 truncate">${item.name}</div>
+                            <div class="text-[11px] text-brand-orange font-semibold">${formatRp(minPrice)} • ${tab}</div>
+                        </div>
+                        <div class="flex gap-1 shrink-0">
+                            <button onclick="jumpAndHighlight(${pageIdx}, '${item.id}'); document.getElementById('search-results').classList.add('hidden');" class="text-[11px] font-bold px-2 py-1 rounded-lg bg-white border border-zinc-200">Buka</button>
+                            <button onclick="quickChoose('${item.id}')" class="text-[11px] font-bold px-2 py-1 rounded-lg bg-brand-orange text-white">+ Pilih</button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Cart & Variant Logic (Konsep 2)
+        function quickChoose(itemId) {
+            const res = findItemById(itemId);
+            if (!res) return;
+            const { item, pageIdx } = res;
+
+            // If single variant and no spice/addons, add directly
+            if (item.variants.length === 1 && !item.spiceLevels && !item.addons) {
+                addToCart({
+                    key: `${item.id}__${item.variants[0].label}`,
+                    name: item.name,
+                    variant: item.variants[0].label,
+                    price: item.variants[0].price,
+                    qty: 1
+                });
+                return;
+            }
+
+            // Open variant modal
+            modalItem = item;
+            modalPageIdx = pageIdx;
+            selectedVariantIdx = 0;
+            selectedSpice = item.spiceLevels ? item.spiceLevels[1] : null;
+            selectedAddons = new Set();
+
+            document.getElementById('vm-category').textContent = MENU_PAGES[pageIdx].tab;
+            document.getElementById('vm-title').textContent = item.name;
+            document.getElementById('vm-note').textContent = item.note || '';
+
+            renderVariantModalBody();
+            const modal = document.getElementById('variant-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function renderVariantModalBody() {
+            const variantsEl = document.getElementById('vm-variants');
+            variantsEl.innerHTML = modalItem.variants.map((v, idx) => `
+                <button onclick="selectedVariantIdx=${idx}; renderVariantModalBody();" class="p-3 rounded-2xl border text-left transition ${selectedVariantIdx === idx ? 'border-brand-orange bg-orange-50 ring-2 ring-brand-orange/30' : 'border-zinc-200 hover:border-zinc-300'}">
+                    <div class="font-bold text-xs text-zinc-900">${v.label}</div>
+                    <div class="text-xs font-extrabold text-brand-orange mt-0.5">${formatRp(v.price)}</div>
+                </button>
+            `).join('');
+
+            const spiceWrap = document.getElementById('vm-spice-wrap');
+            if (modalItem.spiceLevels) {
+                spiceWrap.classList.remove('hidden');
+                document.getElementById('vm-spice-options').innerHTML = modalItem.spiceLevels.map(lvl => `
+                    <button onclick="selectedSpice='${lvl}'; renderVariantModalBody();" class="py-2 rounded-xl border text-xs font-bold transition ${selectedSpice === lvl ? 'border-brand-orange bg-brand-orange text-white' : 'border-zinc-200 text-zinc-700'}">${lvl}</button>
+                `).join('');
+            } else {
+                spiceWrap.classList.add('hidden');
+            }
+
+            const addonsWrap = document.getElementById('vm-addons-wrap');
+            if (modalItem.addons) {
+                addonsWrap.classList.remove('hidden');
+                document.getElementById('vm-addons').innerHTML = modalItem.addons.map((a, idx) => `
+                    <label class="flex items-center justify-between p-2.5 rounded-xl border border-zinc-200 cursor-pointer hover:bg-zinc-50">
+                        <span class="flex items-center gap-2 text-xs font-semibold text-zinc-800">
+                            <input type="checkbox" ${selectedAddons.has(idx) ? 'checked' : ''} onchange="toggleAddon(${idx})" class="accent-orange-500">
+                            ${a.label}
+                        </span>
+                        <span class="text-xs font-bold text-brand-orange">+${formatRp(a.price)}</span>
+                    </label>
+                `).join('');
+            } else {
+                addonsWrap.classList.add('hidden');
+            }
+
+            const basePrice = modalItem.variants[selectedVariantIdx].price;
+            let addonPrice = 0;
+            selectedAddons.forEach(idx => addonPrice += modalItem.addons[idx].price);
+            document.getElementById('vm-price-preview').textContent = formatRp(basePrice + addonPrice);
+        }
+
+        function toggleAddon(idx) {
+            if (selectedAddons.has(idx)) selectedAddons.delete(idx);
+            else selectedAddons.add(idx);
+            renderVariantModalBody();
+        }
+
+        function closeVariantModal() {
+            const modal = document.getElementById('variant-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function confirmVariantAdd() {
+            const v = modalItem.variants[selectedVariantIdx];
+            const parts = [v.label];
+            if (selectedSpice) parts.push(selectedSpice);
+            let addonTotal = 0;
+            selectedAddons.forEach(idx => {
+                parts.push(modalItem.addons[idx].label);
+                addonTotal += modalItem.addons[idx].price;
+            });
+            const variantLabel = parts.join(' • ');
+            addToCart({
+                key: `${modalItem.id}__${variantLabel}`,
+                name: modalItem.name,
+                variant: variantLabel,
+                price: v.price + addonTotal,
+                qty: 1
+            });
+            closeVariantModal();
+        }
+
+        function addToCart(entry) {
+            const existing = cart.find(c => c.key === entry.key);
+            if (existing) existing.qty += 1;
+            else cart.push(entry);
+            updateCartUI();
+        }
+
+        function changeQty(idx, delta) {
+            cart[idx].qty += delta;
+            if (cart[idx].qty <= 0) cart.splice(idx, 1);
+            updateCartUI();
+        }
+
+        function clearCart() {
+            cart = [];
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const totalQty = cart.reduce((s, c) => s + c.qty, 0);
+            const totalPrice = cart.reduce((s, c) => s + c.price * c.qty, 0);
+
+            document.getElementById('nav-cart-count').textContent = totalQty;
+            document.getElementById('float-count').textContent = totalQty;
+            document.getElementById('float-total').textContent = formatRp(totalPrice);
+            document.getElementById('drawer-total').textContent = formatRp(totalPrice);
+
+            const floatBar = document.getElementById('floating-cart-bar');
+            if (totalQty > 0) {
+                floatBar.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+            } else {
+                floatBar.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+            }
+
+            const listEl = document.getElementById('cart-items-list');
+            if (cart.length === 0) {
+                listEl.innerHTML = `<div class="text-center py-8 text-xs text-zinc-400">Belum ada menu dipilih. Klik <strong>+ Pilih</strong> pada buku menu!</div>`;
+            } else {
+                listEl.innerHTML = cart.map((c, idx) => `
+                    <div class="flex items-center justify-between gap-2 p-3 rounded-2xl border border-zinc-200 bg-white">
+                        <div class="min-w-0">
+                            <div class="font-bold text-xs text-zinc-900">${c.name}</div>
+                            <div class="text-[11px] text-zinc-500">${c.variant} • ${formatRp(c.price)}</div>
+                        </div>
+                        <div class="flex items-center gap-2 shrink-0">
+                            <button onclick="changeQty(${idx}, -1)" class="w-7 h-7 rounded-lg bg-zinc-100 hover:bg-zinc-200 font-bold text-sm">−</button>
+                            <span class="font-bold text-xs w-4 text-center">${c.qty}</span>
+                            <button onclick="changeQty(${idx}, 1)" class="w-7 h-7 rounded-lg bg-zinc-900 text-white font-bold text-sm">+</button>
+                        </div>
+                    </div>
+                `).join('');
+            }
+        }
+
+        function setOrderType(type) {
+            orderType = type;
+            const dBtn = document.getElementById('type-dinein');
+            const tBtn = document.getElementById('type-takeaway');
+            if (type === 'Dine-in') {
+                dBtn.className = 'py-2 rounded-xl text-xs font-bold bg-white text-zinc-900 shadow-sm transition';
+                tBtn.className = 'py-2 rounded-xl text-xs font-bold text-zinc-600 transition';
+            } else {
+                tBtn.className = 'py-2 rounded-xl text-xs font-bold bg-white text-zinc-900 shadow-sm transition';
+                dBtn.className = 'py-2 rounded-xl text-xs font-bold text-zinc-600 transition';
+            }
+        }
+
+        function openCart() {
+            const drawer = document.getElementById('cart-drawer');
+            drawer.classList.remove('hidden');
+            drawer.classList.add('flex');
+        }
+
+        function closeCart() {
+            const drawer = document.getElementById('cart-drawer');
+            drawer.classList.add('hidden');
+            drawer.classList.remove('flex');
+        }
+
+        function checkoutWhatsApp() {
+            if (cart.length === 0) {
+                alert('Pilih minimal 1 menu dulu ya!');
+                return;
+            }
+            const name = document.getElementById('cust-name').value.trim() || '-';
+            const table = document.getElementById('cust-table').value.trim() || '-';
+            const note = document.getElementById('cust-note').value.trim();
+            const total = cart.reduce((s, c) => s + c.price * c.qty, 0);
+
+            let msg = `Halo MinDog! Saya mau pesan dari *Buku Menu NDOG! Official*:\n\n`;
+            msg += `*Tipe:* ${orderType}\n`;
+            msg += `*Nama:* ${name}\n`;
+            msg += `*Meja / Jam Ambil:* ${table}\n\n`;
+            msg += `*Daftar Pesanan:*\n`;
+            cart.forEach((c, i) => {
+                msg += `${i + 1}. ${c.name} (${c.variant}) x${c.qty} = ${formatRp(c.price * c.qty)}\n`;
+            });
+            msg += `\n*Estimasi Total:* ${formatRp(total)}`;
+            if (note) msg += `\n*Catatan:* ${note}`;
+
+            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
+        }
+
+        // Keyboard & Touch Swipe navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+            if (e.key === 'ArrowRight') nextPage();
+            if (e.key === 'ArrowLeft') prevPage();
+        });
+
+        let touchStartX = 0;
+        const touchArea = document.getElementById('book-touch-area');
+        touchArea.addEventListener('touchstart', (e) => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+        touchArea.addEventListener('touchend', (e) => {
+            const diff = touchStartX - e.changedTouches[0].screenX;
+            if (Math.abs(diff) > 55) {
+                if (diff > 0) nextPage();
+                else prevPage();
+            }
+        }, { passive: true });
+
+        window.addEventListener('resize', () => renderBook());
+
+        // Init
+        renderMoodChips();
+        renderBook();
+        updateCartUI();
+    </script>
+</body>
+</html>
