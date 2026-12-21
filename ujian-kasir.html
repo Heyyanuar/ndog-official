@@ -781,17 +781,18 @@
             else if (score >= 70) { gradeLabel = "Baik / Lulus (Grade B)"; gradeColor = "bg-blue-50 text-blue-700 border-blue-200"; }
             else if (score >= 55) { gradeLabel = "Cukup (Grade C)"; gradeColor = "bg-amber-50 text-amber-700 border-amber-200"; }
 
-            const waMsg = `*Halo Manajemen NDOG! Official* 💬%0ASaya telah menyelesaikan Ujian Kasir WhatsApp & Closing:%0A%0A` +
-                `- *Nama:* ${encodeURIComponent(staffProfile.name)}%0A` +
-                `- *Email:* ${encodeURIComponent(staffProfile.email)}%0A` +
-                `- *Posisi:* ${encodeURIComponent(staffProfile.role)}%0A` +
-                `- *Skor Akhir:* *${score} / 100* (${encodeURIComponent(gradeLabel)})%0A` +
-                `- *Benar:* ${correctCount}/30 | *Salah:* ${wrongCount}${unansweredCount > 0 ? ' | *Kosong:* ' + unansweredCount : ''}%0A` +
-                `- *Nomor Soal Salah:* ${encodeURIComponent(wrongListText)}%0A` +
-                `- *Waktu Pengerjaan:* ${encodeURIComponent(durationText)}${isTimeout ? ' (Waktu Habis)' : ''}%0A%0A` +
-                `🔍 *Cek Detail Jawaban & Pembahasan (Khusus Manajemen):*%0A${encodeURIComponent(reviewUrl)}%0A%0ATerima kasih!`;
+            const waText = `*Halo Manajemen NDOG! Official* 💬\n` +
+                `Saya telah menyelesaikan *Ujian Kasir WhatsApp & Closing*:\n\n` +
+                `- *Nama:* ${staffProfile.name}\n` +
+                `- *Email:* ${staffProfile.email}\n` +
+                `- *Posisi:* ${staffProfile.role}\n` +
+                `- *Skor Akhir:* *${score} / 100* (${gradeLabel})\n` +
+                `- *Benar:* ${correctCount}/30 | *Salah:* ${wrongCount}${unansweredCount > 0 ? ' | *Kosong:* ' + unansweredCount : ''}\n` +
+                `- *Nomor Soal Salah:* ${wrongListText}\n` +
+                `- *Waktu Pengerjaan:* ${durationText}${isTimeout ? ' (Waktu Habis)' : ''}\n\n` +
+                `🔍 *Cek Detail Jawaban & Pembahasan (Khusus Manajemen):*\n${reviewUrl}\n\nTerima kasih!`;
 
-            const waUrl = `https://wa.me/${WA_NUMBER}?text=${waMsg}`;
+            const waUrl = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(waText)}`;
 
             document.getElementById('exam-card').classList.add('hidden');
             const resultCard = document.getElementById('result-card');
