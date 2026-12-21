@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ujian Kasir WhatsApp, Etika &amp; Closing NDOG! Official</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            orange: '#FF6B00',
+                            orangeLight: '#FFB800',
+                            dark: '#18181B',
+                            zinc: '#F4F4F5'
+                        }
+                    },
+                    fontFamily: {
+                        outfit: ['Outfit', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-[#F8F9FA] text-brand-dark font-sans antialiased min-h-screen flex flex-col selection:bg-brand-orange selection:text-white">
+
+    <!-- Top Bar -->
+    <header class="bg-white border-b border-black/5 sticky top-0 z-40 shadow-sm">
+        <div class="max-w-4xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl overflow-hidden border border-black/5 p-0.5 bg-white shadow-sm flex items-center justify-center">
+                    <img src="assets/logo.png" alt="NDOG! Logo" class="w-full h-full object-contain">
+                </div>
+                <div>
+                    <h1 class="text-sm font-black font-outfit uppercase tracking-wider text-brand-dark">NDOG! Official</h1>
+                    <p class="text-[11px] text-gray-500 font-medium">Ujian Kasir WhatsApp, Etika &amp; Closing</p>
+                </div>
+            </div>
+            <div id="header-badge" class="text-xs font-bold text-brand-orange bg-orange-50 px-3 py-1.5 rounded-full border border-orange-200 font-outfit">
+                Evaluasi Kasir
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow max-w-4xl mx-auto px-6 py-10 w-full">
+
+        <!-- INTRO & PIN VERIFICATION SCREEN -->
+        <div id="intro-card" class="bg-white rounded-3xl p-8 md:p-12 border border-black/5 shadow-xl">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-100/70 border border-brand-orange/20 mb-6">
+                <span class="w-2 h-2 rounded-full bg-brand-orange animate-ping"></span>
+                <span class="text-[11px] font-black tracking-wider text-brand-orange uppercase font-outfit">Tes Standar Layanan &amp; Ketelitian Kasir</span>
+            </div>
+
+            <h2 class="text-3xl md:text-5xl font-black font-outfit text-brand-dark mb-4 tracking-tight leading-tight">
+                Ujian Kasir WhatsApp:<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-amber-500">Pelayanan, QRIS &amp; Closing NDOG!</span>
+            </h2>
+
+            <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-6">
+                Ujian ini berisi <strong>30 soal studi kasus &amp; soal jebakan</strong> seputar etika membalas WhatsApp pelanggan, validasi QRIS &amp; TikTok Voucher, pemesanan driver ojol, penanganan komplain, dan teknik <em>closing</em> yang benar. Masukkan <strong>Kode Akses (PIN)</strong> dan kerjakan dalam waktu maksimal <strong>30 menit</strong>.
+            </p>
+
+            <!-- Topic Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-8">
+                <div class="bg-emerald-50/70 border border-emerald-200/70 rounded-2xl p-4">
+                    <span class="text-xs font-black text-emerald-700 font-outfit uppercase tracking-wider block">Bagian 1 • Etika Chat</span>
+                    <span class="text-sm font-bold text-brand-dark block mt-1">Kesopanan &amp; Empati</span>
+                    <span class="text-[11px] text-gray-500 block mt-1">Nada ramah, hindari jebakan singkatan, &amp; hadapi komplain.</span>
+                </div>
+                <div class="bg-amber-50/70 border border-amber-200/70 rounded-2xl p-4">
+                    <span class="text-xs font-black text-amber-700 font-outfit uppercase tracking-wider block">Bagian 2 • SOP Order</span>
+                    <span class="text-sm font-bold text-brand-dark block mt-1">QRIS, Ojol &amp; Voucher</span>
+                    <span class="text-[11px] text-gray-500 block mt-1">Jebakan bukti transfer, TikTok Voucher, &amp; alamat ojol.</span>
+                </div>
+                <div class="bg-purple-50/70 border border-purple-200/70 rounded-2xl p-4">
+                    <span class="text-xs font-black text-purple-700 font-outfit uppercase tracking-wider block">Bagian 3 • Closing</span>
+                    <span class="text-sm font-bold text-brand-dark block mt-1">Rekap &amp; Follow-Up</span>
+                    <span class="text-[11px] text-gray-500 block mt-1">Rekap varian, soft upselling, &amp; update driver jalan.</span>
+                </div>
+            </div>
+
+            <!-- Form Identitas & PIN -->
+            <form id="start-form" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-1.5 font-outfit">Nama Lengkap</label>
+                        <input id="staff-name" type="text" required placeholder="Contoh: Rina Putri" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none text-sm font-medium">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-1.5 font-outfit">Posisi / Cabang</label>
+                        <select id="staff-role" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none text-sm font-medium bg-white">
+                            <option value="Kasir / Admin WA - Cabang Tenggilis V">Kasir / Admin WA - Cabang Tenggilis V</option>
+                            <option value="Kasir / Admin WA - Cabang Tenggilis C-2">Kasir / Admin WA - Cabang Tenggilis C-2</option>
+                            <option value="Kandidat / Pelamar Kasir Baru">Kandidat / Pelamar Kasir Baru</option>
+                            <option value="Leader / Supervisor Outlet">Leader / Supervisor Outlet</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-1.5 font-outfit">Email Aktif</label>
+                        <input id="staff-email" type="email" required placeholder="email@contoh.com" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none text-sm font-medium">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-1.5 font-outfit">Kode Akses (PIN Manajemen)</label>
+                        <input id="staff-pin" type="password" inputmode="numeric" required placeholder="Masukkan 6 digit PIN" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand-orange focus:ring-2 focus:ring-brand-orange/20 outline-none text-sm font-bold tracking-widest">
+                    </div>
+                </div>
+
+                <p id="pin-error" class="hidden text-xs font-bold text-red-600 bg-red-50 border border-red-200 rounded-xl px-4 py-2.5">
+                    ⚠️ Kode Akses (PIN) salah. Silakan minta PIN resmi ke manajemen NDOG! Official.
+                </p>
+
+                <button type="submit" class="w-full bg-brand-orange hover:bg-orange-600 text-white font-outfit font-extrabold text-sm md:text-base py-4 rounded-2xl shadow-lg shadow-orange-500/25 transition active:scale-[0.99] flex items-center justify-center gap-2">
+                    <span>Mulai Ujian Kasir (30 Soal • 30 Menit)</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </form>
+        </div>
+
+        <!-- EXAM SCREEN -->
+        <div id="exam-card" class="hidden space-y-5">
+            <!-- Sticky Progress & Timer -->
+            <div class="bg-white rounded-2xl p-4 sm:p-5 border border-black/5 shadow-sm flex flex-wrap items-center justify-between gap-4">
+                <div>
+                    <span class="text-[11px] font-bold text-gray-400 uppercase tracking-wider block">Progress Soal</span>
+                    <span id="progress-text" class="font-outfit font-black text-lg text-brand-dark">Soal 1 dari 30</span>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="text-right">
+                        <span class="text-[11px] font-bold text-gray-400 uppercase tracking-wider block">Sisa Waktu</span>
+                        <span id="timer-display" class="font-outfit font-black text-xl text-brand-orange">30:00</span>
+                    </div>
+                    <div class="w-10 h-10 rounded-xl bg-orange-50 border border-orange-200 flex items-center justify-center text-brand-orange">
+                        <i class="fa-regular fa-clock"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question Box -->
+            <div class="bg-white rounded-3xl p-6 md:p-10 border border-black/5 shadow-lg">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                    <span id="q-category" class="px-3 py-1 rounded-full bg-orange-50 border border-orange-200 text-brand-orange text-[11px] font-extrabold uppercase tracking-wider font-outfit"></span>
+                    <span id="q-answered-count" class="text-xs font-bold text-gray-400">Terjawab: 0/30</span>
+                </div>
+
+                <h3 id="q-text" class="font-outfit font-bold text-lg md:text-xl text-brand-dark leading-snug mb-6 whitespace-pre-line"></h3>
+
+                <div id="q-options" class="space-y-3"></div>
+
+                <!-- Navigation Buttons -->
+                <div class="mt-8 pt-6 border-t border-gray-100 flex items-center justify-between gap-3">
+                    <button id="prev-q-btn" onclick="prevQuestion()" class="px-5 py-3 rounded-xl border border-gray-200 text-xs sm:text-sm font-bold text-gray-600 hover:bg-gray-50 transition disabled:opacity-40">
+                        ← Sebelumnya
+                    </button>
+                    <button id="next-q-btn" onclick="nextQuestion()" class="px-6 py-3 rounded-xl bg-brand-dark hover:bg-brand-orange text-white text-xs sm:text-sm font-bold transition">
+                        Berikutnya →
+                    </button>
+                    <button id="submit-exam-btn" onclick="confirmFinishExam()" class="hidden px-6 py-3 rounded-xl bg-[#25D366] hover:bg-[#1fb857] text-white text-xs sm:text-sm font-extrabold shadow-md transition">
+                        Selesai &amp; Kirim Hasil ✓
+                    </button>
+                </div>
+            </div>
+
+            <!-- Question Navigator Dots -->
+            <div class="bg-white rounded-2xl p-5 border border-black/5 shadow-sm">
+                <div class="flex items-center justify-between mb-3">
+                    <span class="text-xs font-bold text-gray-500 uppercase tracking-wider font-outfit">Navigasi Nomor Soal</span>
+                    <button onclick="confirmFinishExam()" class="text-xs font-extrabold text-brand-orange hover:underline">Kumpulkan Sekarang</button>
+                </div>
+                <div id="q-nav-grid" class="grid grid-cols-6 sm:grid-cols-10 gap-2"></div>
+            </div>
+        </div>
+
+        <!-- RESULT SCREEN -->
+        <div id="result-card" class="hidden bg-white rounded-3xl p-8 md:p-12 border border-black/5 shadow-xl"></div>
+
+        <!-- MANAGEMENT REMOTE REVIEW SCREEN -->
+        <div id="remote-review-card" class="hidden bg-white rounded-3xl p-8 md:p-12 border border-black/5 shadow-xl"></div>
+
+    </main>
+
+    <script>
+        const ACCESS_PIN = "012345";
+        const WA_NUMBER = "6282231347505";
+        const EXAM_DURATION_SECONDS = 30 * 60;
+
+        // 30 Soal Kasir (Campuran Etika, SOP WA/QRIS/Ojol/TikTok Voucher, Closing & Soal Jebakan)
+        const QUESTIONS = [
+            {
+                cat: "Etika WhatsApp",
+                q: "Pelanggan baru mengirim pesan: 'P, menu'. Balasan kasir yang paling tepat dan profesional adalah...",
+                opts: [
+                    "P, langsung cek aja di IG ya kak.",
+                    "Halo Kak, selamat datang di NDOG! Official Surabaya 😊 Untuk daftar menu & harga resmi outlet bisa cek di ndogofficial.my.id/menu ya Kak. Mau pesan menu apa hari ini?",
+                    "Mau pesan apa? Sebutin aja langsung.",
+                    "Silakan ketik format: Nama/Alamat/Pesanan."
+                ],
+                ans: 1,
+                reason: "Sapaan ramah khas NDOG! Official, menyebut link menu resmi (ndogofficial.my.id/menu), dan langsung membuka percakapan yang membantu."
+            },
+            {
+                cat: "Soal Jebakan • Antrean Ramai",
+                q: "Outlet sedang sangat ramai sehingga chat WA baru sempat dibalas 7 menit kemudian. Pelanggan terlanjur menulis 'Halo?? Kok cuma diread?'. Bagaimana balasan yang PALING tepat?",
+                opts: [
+                    "Maaf kak lagi rame banget nih kasirnya sendirian, sabar ya.",
+                    "Mohon maaf sekali atas keterlambatannya ya Kak 🙏 Saat ini outlet sedang padat pesanan, namun chat Kakak sudah kami tangani sekarang. Boleh dibantu mau pesan menu apa, Kak?",
+                    "Maaf kak, tadi kepencet kebaca. Mau pesan apa?",
+                    "Kalau mau cepat langsung datang ke outlet aja kak, soalnya WA lagi antre."
+                ],
+                ans: 1,
+                reason: "Jebakan: Opsi A & C terkesan mencari alasan/menyalahkan situasi, opsi D terkesan mengusir. Opsi B meminta maaf tulus tanpa alasan berlebihan dan langsung fokus melayani."
+            },
+            {
+                cat: "Etika WhatsApp",
+                q: "Pelanggan bertanya dengan bahasa santai/daerah: 'Mas, sego ndog krispi sik onok ta jam sakmene?'. Sikap kasir yang benar adalah...",
+                opts: [
+                    "Masih ada.",
+                    "Mohon gunakan bahasa Indonesia yang baku ya Kak agar mudah diproses.",
+                    "Masih ready, Kak! Sego Ndog Krispi hangat siap kami masak sekarang. Kakak mau pesan berapa porsi dan level sambal berapa?",
+                    "Ready kak, silakan tf dulu ya."
+                ],
+                ans: 2,
+                reason: "Tetap ramah, menanggapi dengan hangat, menjawab ketersediaan, dan langsung mengarahkan ke detail varian/level."
+            },
+            {
+                cat: "Soal Jebakan • QRIS Pending",
+                q: "Pelanggan mengirim screenshot bukti transfer QRIS dengan nominal pas, TAPI di bagian bawah screenshot tertulis kecil 'Transaksi Sedang Diproses / Pending', dan di HP/sistem kasir dana belum masuk. Apa tindakan kasir?",
+                opts: [
+                    "Langsung masak saja karena pelanggan sudah niat bayar dan kirim screenshot.",
+                    "Meminta maaf dengan sopan, menjelaskan bahwa dana belum masuk di mutasi kasir karena status masih diproses, dan menunggu hingga status berhasil sebelum dimasak.",
+                    "Menuduh pelanggan mengirim bukti editan agar segera transfer ulang.",
+                    "Memasak dulu lalu menyuruh driver ojol menagih uang tunai ke rumah pelanggan."
+                ],
+                ans: 1,
+                reason: "Jebakan QRIS! Bukti bertuliskan 'Diproses/Pending' belum tentu berhasil masuk ke rekening outlet. Wajib cek mutasi riil kasir dengan komunikasi tetap sopan."
+            },
+            {
+                cat: "Soal Jebakan • Potongan / Nominal Kurang",
+                q: "Total pesanan adalah Rp38.000. Pelanggan transfer QRIS tetapi yang masuk di mutasi hanya Rp35.000 (kurang Rp3.000). Pelanggan chat: 'Udah lunas ya kak, langsung proses'. Bagaimana respon kasir?",
+                opts: [
+                    "Mengikhlaskan Rp3.000 supaya tidak ribut dengan pelanggan.",
+                    "Menyalahkan aplikasi bank pelanggan dan membatalkan pesanan.",
+                    "Terima kasih Kak, pembayaran Rp35.000 sudah masuk 🙏 Namun total pesanan Rp38.000 sehingga masih kurang Rp3.000 ya Kak. Boleh dibantu pelunasan kekurangannya agar langsung kami masak?",
+                    "Kurang 3rb kak, gak bisa diproses kalau belum pas."
+                ],
+                ans: 2,
+                reason: "Tetap apresiasi pembayaran yang sudah masuk, sampaikan nominal kekurangan secara jelas & sopan tanpa nada menuduh."
+            },
+            {
+                cat: "SOP Pemesanan Offline + Ojol",
+                q: "Pelanggan mengirim list pesanan dari menu.html untuk diantar ke rumah, dan meminta: 'Pesankan ojolnya dulu ya kak, nanti kalau driver udah sampai rumah baru saya bayar ke drivernya (COD)'. Apa keputusan kasir?",
+                opts: [
+                    "Setuju saja agar closing cepat.",
+                    "Menolak dengan kasar: 'Gak bisa COD kak!'",
+                    "Menjelaskan dengan sopan bahwa sistem pesan offline + bantu pesan ojol menggunakan pembayaran QRIS lunas di awal sebelum dimasak dan dipesankan driver.",
+                    "Meminta driver ojol menalangi dulu uang makanannya."
+                ],
+                ans: 2,
+                reason: "Jebakan COD ojol! SOP pesan offline hemat NDOG! Official: pembayaran QRIS wajib lunas dulu baru dimasak hangat dan dipesankan driver."
+            },
+            {
+                cat: "Soal Jebakan • Premature Closing",
+                q: "Pelanggan chat: 'Kak pesan Sego Ndog Kornet 2 sama Indomie Hot 1'. Kasir langsung membalas: 'Siap kak, total 54rb, ini QRIS-nya ya'. Di mana letak kesalahan fatal kasir?",
+                opts: [
+                    "Tidak ada salahnya, malah cepat.",
+                    "Belum menanyakan varian Sego Ndog (Biasa/Krispi) dan Level Pedas Indomie (0/1/3/5), serta tipe pesanan (Dine-in/Takeaway/Antar Ojol).",
+                    "Seharusnya langsung dimasak dulu baru kirim QRIS.",
+                    "Seharusnya menyuruh pelanggan isi form Google."
+                ],
+                ans: 1,
+                reason: "Jebakan premature closing! Sego Ndog Kornet punya harga beda antara Biasa (17k) & Krispi (20k), dan Indomie Hot wajib tanya Level 0/1/3/5."
+            },
+            {
+                cat: "TikTok Voucher",
+                q: "Pelanggan datang/chat ingin pakai promo TikTok Voucher, tapi ia hanya menunjukkan tangkapan layar video TikTok tanpa memesan di fitur TikTok Voucher. Bagaimana cara kasir menjawab?",
+                opts: [
+                    "Langsung kasih harga promo supaya pelanggan senang.",
+                    "Bilang 'Video aja gak berlaku kak!'",
+                    "Menjelaskan dengan ramah: 'Untuk dapat harga TikTok Voucher, Kakak bisa klik keranjang/voucher langsung di video akun @ndog_segondog.ubaya, selesaikan pesanan di TikTok, lalu tunjukkan kode vouchernya ke kasir untuk di-redeem ya Kak 😊'",
+                    "Menyuruh pelanggan menunggu jam live TikTok malam hari."
+                ],
+                ans: 2,
+                reason: "TikTok Voucher harus dipesan melalui fitur voucher di video @ndog_segondog.ubaya agar keluar kode voucher resmi yang bisa di-redeem di kasir."
+            },
+            {
+                cat: "Etika WhatsApp",
+                q: "Manakah gaya penulisan chat WhatsApp yang PALING tepat saat mengirim rincian harga ke pelanggan?",
+                opts: [
+                    "sego ndog 15k katsu 20k esteh 3k tot 38k",
+                    "SEGO NDOG 15.000, KATSU 20.000, ES TEH 3.000 = 38.000",
+                    "Berikut rincian pesanannya ya Kak:\n• 1x Sego Ndog Krispi Original: Rp15.000\n• 1x Katsu Mentai: Rp20.000\n• 1x Es Teh Ori Reguler: Rp3.000\nTotal: Rp38.000",
+                    "Totalnya 38 ribu ya kak jangan lupa bayar."
+                ],
+                ans: 2,
+                reason: "Format poin rapi per baris memudahkan pelanggan mengecek ulang pesanan dan terlihat jauh lebih profesional."
+            },
+            {
+                cat: "Soal Jebakan • Menu Habis",
+                q: "Pelanggan memesan 'Goh Yong Full Udang Krispi', padahal stok udang sedang habis. Respon kasir yang paling tepat adalah...",
+                opts: [
+                    "Udang habis kak, ganti ayam aja ya?",
+                    "Mohon maaf Kak, untuk Goh Yong Full Udang Krispi saat ini sedang kosong 🙏 Kami masih ready Goh Yong Full Ayam Krispi (Rp22.000) atau Kekian Ayam yang sama-sama renyah. Mau dicoba yang mana, Kak?",
+                    "Kosong kak, silakan pilih menu lain di website.",
+                    "Langsung mengganti pesanannya jadi Ayam tanpa konfirmasi."
+                ],
+                ans: 1,
+                reason: "Selalu beri alternatif solusi yang spesifik (beserta harganya) saat menu utama kosong, dan jangan pernah mengganti tanpa izin."
+            },
+            {
+                cat: "Soal Jebakan • Menyalahkan Tim",
+                q: "Pesanan pelanggan terlambat 15 menit karena dapur sedang overload. Pelanggan bertanya: 'Kok lama banget kak?'. Jawaban mana yang DILARANG keras?",
+                opts: [
+                    "Mohon maaf sudah menunggu ya Kak 🙏 Pesanan Kakak sedang dalam proses masak akhir di dapur, sebentar lagi siap.",
+                    "Iya Kak, anak dapur hari ini kerjanya lagi lambat banget, mohon ditunggu ya.",
+                    "Mohon maaf atas keterlambatannya Kak, antrean di outlet sedang padat. Kami usahakan secepatnya selesai ya Kak.",
+                    "Terima kasih sudah bersabar Kak, pesanan Kakak tinggal tahap packing."
+                ],
+                ans: 1,
+                reason: "Jebakan profesionalisme! Kasir tidak boleh menjelekkan atau menyalahkan tim dapur/driver di depan pelanggan. NDOG! adalah satu tim."
+            },
+            {
+                cat: "Soft Upselling",
+                q: "Pelanggan memesan 2 porsi Sego Ndog Krispi + 1 Indomie Hot tanpa memesan minuman. Kalimat *soft upselling* yang paling sopan dan efektif saat closing adalah...",
+                opts: [
+                    "Harus tambah minum kak biar gak seret.",
+                    "Sekalian tambah Es Teh S.O.L.O Original (mulai Rp3.000) atau Es Teh Yogurt buat penyegar setelah makan pedasnya, Kak? 😊",
+                    "Minumnya gak sekalian beli di sini aja? Lebih murah lho.",
+                    "Nambah snack gak kak? Biar rame."
+                ],
+                ans: 1,
+                reason: "Menawarkan relevansi (minuman segar untuk menemani makanan pedas) dengan menyebut harga terjangkau tanpa memaksa."
+            },
+            {
+                cat: "Soal Jebakan • Harga Aplikasi vs Outlet",
+                q: "Pelanggan komplain di WA: 'Kok di GoFood harganya 28rb, di menu.html cuma 17rb? Nipu ya?'. Bagaimana kasir harus menjawab?",
+                opts: [
+                    "Ya memang beda kak, jangan samain.",
+                    "Kalau mau murah ya datang ke sini aja.",
+                    "Mohon maaf kalau bikin bingung ya Kak 🙏 Harga di aplikasi ojol memang disesuaikan dengan biaya komisi/layanan aplikasi. Nah, di menu.html adalah harga resmi outlet yang jauh lebih hemat! Kakak bisa pesan lewat WA ini dan tetap kami bantu pesankan ojolnya kok 😊",
+                    "GoFood yang naikin harga kak, bukan kami."
+                ],
+                ans: 2,
+                reason: "Menjelaskan dengan tenang, transparan, dan mengarahkan keunggulan pesan langsung (lebih hemat + tetap dibantu ojol) tanpa menyalahkan pihak lain secara emosional."
+            },
+            {
+                cat: "SOP Antar Ojol",
+                q: "Saat pelanggan memilih opsi 'Antar Ojol' via WA, informasi apa yang WAJIB dipastikan kasir sebelum memesan driver?",
+                opts: [
+                    "Cukup nama panggilan saja.",
+                    "Alamat lengkap / pin titik lokasi yang akurat, nomor HP penerima aktif, dan konfirmasi bahwa ongkir ojol ditanggung/disepakati sesuai aplikasi.",
+                    "Warna rumah dan pekerjaan pelanggan.",
+                    "Memesan driver dulu baru tanya alamat."
+                ],
+                ans: 1,
+                reason: "Tanpa titik lokasi & nomor penerima yang jelas, driver bisa nyasar atau ongkir membengkak."
+            },
+            {
+                cat: "Soal Jebakan • Janji Waktu",
+                q: "Saat hujan deras di Surabaya, pelanggan bertanya: 'Driver kira-kira berapa menit sampai rumah saya di Rungkut?'. Jawaban kasir yang paling aman dan jujur adalah...",
+                opts: [
+                    "Pasti 10 menit sampai Kak, dijamin!",
+                    "Gak tau kak, tergantung hujannya.",
+                    "Pesanan sudah kami siapkan Kak, saat ini sedang mencari driver. Karena kondisi sedang hujan, estimasi perjalanan biasanya agak lebih lama sekitar 20–30 menit ya Kak. Nanti posisi driver kami kabari 🙏",
+                    "Tunggu aja di depan rumah ya kak."
+                ],
+                ans: 2,
+                reason: "Jebakan over-promise! Jangan pernah menjamin 'pasti 10 menit' saat hujan. Beri estimasi realistis dan komunikasikan kondisi dengan jujur."
+            },
+            {
+                cat: "Closing yang Benar",
+                q: "Pembayaran QRIS dari pelanggan baru saja masuk ke mutasi kasir. Apa langkah closing tahap pertama yang benar?",
+                opts: [
+                    "Mengirim stiker jempol saja.",
+                    "Membalas: 'Terima kasih Kak, pembayaran Rp38.000 sudah kami terima ✅ Pesanan langsung kami masak hangat ya! Setelah selesai & driver jalan akan kami info kembali 🙏'",
+                    "Tidak usah dibalas, langsung masak saja biar cepat.",
+                    "Membalas: 'Oke masuk.'"
+                ],
+                ans: 1,
+                reason: "Memberi kepastian bahwa dana sudah aman diterima, makanan sedang dimasak hangat, dan akan ada update berikutnya."
+            },
+            {
+                cat: "Closing yang Benar",
+                q: "Driver ojol sudah mengambil makanan dan berangkat menuju lokasi pelanggan. Apa yang sebaiknya dikirim kasir ke WhatsApp pelanggan?",
+                opts: [
+                    "Tidak perlu kirim apa-apa, biar pelanggan tunggu sendiri.",
+                    "Mengirim info driver/link pelacakan (jika ada) disertai ucapan: 'Pesanan sudah dibawa driver ya Kak. Mohon dicek kelengkapannya saat tiba. Selamat menikmati hidangan NDOG! Official 😊'",
+                    "Makanan udah jalan, awas gak dibukain pintunya.",
+                    "Jangan lupa kasih bintang 5 ya kak sekarang juga."
+                ],
+                ans: 1,
+                reason: "Update saat driver berangkat membuat pelanggan tenang dan merasa dilayani sampai tuntas."
+            },
+            {
+                cat: "Soal Jebakan • Komplain Salah Pesanan",
+                q: "Pelanggan chat sambil marah: 'Kak ini kok Sego Ndog-nya gak dikasih sambal?! Padahal saya udah pesan!'. Setelah kasir cek riwayat chat, ternyata memang kasir yang lupa memasukkan catatan 'sambal'. Sikap kasir yang benar adalah...",
+                opts: [
+                    "Bilang 'Tadi kakak gak nulis di catatan sih.'",
+                    "Mengakui kelalaian dengan tulus tanpa defensif, meminta maaf, dan segera menawarkan solusi (misal kirim ulang sambal jika dekat / voucher kompensasi di order berikutnya sesuai SOP manajemen).",
+                    "Menyalahkan bagian packing dapur.",
+                    "Mengabaikan chat karena makanan sudah sampai."
+                ],
+                ans: 1,
+                reason: "Jika memang kesalahan tim internal, akui dengan elegan, minta maaf, dan berikan solusi nyata agar pelanggan tidak kapok."
+            },
+            {
+                cat: "Soal Jebakan • Komplain Level Pedas",
+                q: "Pelanggan memesan Indomie Hot Level 5. Setelah sampai, ia chat: 'Kok pedas banget sih gak bisa dimakan!'. Padahal di chat awal jelas ia sendiri yang minta Level 5. Cara membalas yang paling bijak adalah...",
+                opts: [
+                    "Lah kan kakak sendiri yang minta level 5 tadi!",
+                    "Makanya jangan sok kuat makan pedas kak.",
+                    "Mohon maaf kalau rasanya terlalu pedas untuk Kakak 🙏 Sesuai catatan pesanan sebelumnya memang dipilih Level 5 (tingkat paling pedas). Untuk pesanan berikutnya kami rekomendasikan Level 1 atau 3 ya Kak agar lebih pas dinikmati 😊",
+                    "Salah sendiri gak bilang dari awal."
+                ],
+                ans: 2,
+                reason: "Jebakan defensif! Menyalahkan pelanggan secara kasar hanya memicu konflik. Sampaikan fakta dengan lembut dan beri rekomendasi untuk order berikutnya."
+            },
+            {
+                cat: "Etika WhatsApp",
+                q: "Pelanggan bertanya pukul 00.15 WIB (15 menit setelah outlet tutup pukul 00.00 WIB). Bagaimana sebaiknya kasir/admin menanggapi esok paginya pukul 07.00 WIB?",
+                opts: [
+                    "Tidak perlu dibalas karena sudah lewat kemarin malam.",
+                    "Balas singkat: 'Sudah tutup tadi malam kak.'",
+                    "Halo Kak, selamat pagi 😊 Mohon maaf chat semalam baru terbaca karena outlet tutup pukul 00.00 WIB. Saat ini NDOG! Official sudah buka kembali (07.00–00.00 WIB). Apakah masih ingin pesan hari ini, Kak?",
+                    "Lain kali pesan sebelum jam 12 malam ya kak."
+                ],
+                ans: 2,
+                reason: "Chat yang masuk di luar jam operasional tetap wajib di-follow up saat outlet buka karena berpotensi menjadi transaksi pagi."
+            },
+            {
+                cat: "SOP Menu & Harga",
+                q: "Pelanggan bertanya: 'Kak, kalau beli Es Teh S.O.L.O Original Jumbo harganya berapa di outlet?'. Jawaban yang tepat sesuai Buku Menu resmi adalah...",
+                opts: [
+                    "Rp3.000 Kak.",
+                    "Rp5.000 Kak (untuk ukuran Reguler Rp3.000, dan ukuran Jumbo Rp5.000) 😊",
+                    "Rp8.000 Kak.",
+                    "Rp10.000 Kak."
+                ],
+                ans: 1,
+                reason: "Jebakan varian ukuran! Harga Es Teh Original adalah Rp3.000 untuk Reguler dan Rp5.000 untuk Jumbo."
+            },
+            {
+                cat: "SOP Menu & Harga",
+                q: "Pelanggan ingin pesan 'Sego Ndog Bakar + Nasi Daun Jeruk'. Pilihan telur apa yang harus dikonfirmasi kasir?",
+                opts: [
+                    "Biasa atau Krispi",
+                    "Ceplok atau Dadar",
+                    "Rebus atau Setengah Matang",
+                    "Tidak ada pilihan"
+                ],
+                ans: 1,
+                reason: "Sesuai Buku Menu resmi NDOG!, Sego Ndog Bakar + Nasi Daun Jeruk (Rp16.000) memiliki pilihan telur Ceplok atau Dadar."
+            },
+            {
+                cat: "Soal Jebakan • Bulk Order",
+                q: "Ada mahasiswa chat ingin pesan 35 kotak Nasi Ayam Katsu untuk acara kampus besok pagi jam 08.00. Tindakan kasir yang paling tepat adalah...",
+                opts: [
+                    "Menolak karena terlalu banyak.",
+                    "Menyuruh datang besok pagi langsung tanpa DP.",
+                    "Menyambut antusias, mencatat detail menu & jam ambil, lalu mengonfirmasi DP/pembayaran serta jadwal produksi ke Leader/Manajemen agar stok bahan siap.",
+                    "Menjanjikan gratis ongkir tanpa cek jarak."
+                ],
+                ans: 2,
+                reason: "Pesanan jumlah besar (bulk order) untuk besok pagi wajib dikoordinasikan dengan dapur/manajemen dan dikonfirmasi DP-nya."
+            },
+            {
+                cat: "TikTok Voucher",
+                q: "Pelanggan sudah menunjukkan kode TikTok Voucher di kasir untuk di-redeem, tetapi saat dicek status kode sudah 'Used / Terpakai'. Bagaimana sikap kasir?",
+                opts: [
+                    "Langsung kasih makanan karena kasihan.",
+                    "Menolak dengan suara keras di depan antrean lain.",
+                    "Menunjukkan layar verifikasi dengan sopan dan tenang: 'Mohon maaf Kak, saat dicek di sistem kode voucher ini statusnya sudah terpakai sebelumnya. Boleh dicek kembali akun TikTok-nya atau silakan transaksi dengan harga normal outlet ya Kak 🙏'",
+                    "Menahan HP pelanggan."
+                ],
+                ans: 2,
+                reason: "Menjaga ketegasan SOP (tidak ada double redeem) namun tetap menghormati privasi dan harga diri pelanggan."
+            },
+            {
+                cat: "Soal Jebakan • Multi-Cabang",
+                q: "Pelanggan chat mau dine-in dan bertanya: 'Outlet Tenggilis yang Wi-Fi-nya 100 Mbps dan banyak colokan itu yang di mana ya kak?'. Jawaban yang tepat adalah...",
+                opts: [
+                    "Dua-duanya 100 Mbps kak.",
+                    "Cabang Utama kami di Jl. Tenggilis Mejoyo Utara V Blok BB No.23, Surabaya ya Kak (Wi-Fi 100 Mbps), sedangkan Cabang 2 ada di Tenggilis Mejoyo Blok C No.2 (Wi-Fi 50 Mbps). Ditunggu kedatangannya Kak! 😊",
+                    "Di Tenggilis Mejoyo Selatan No.23 kak.",
+                    "Gak ada Wi-Fi gratis kak."
+                ],
+                ans: 1,
+                reason: "Jebakan alamat & kecepatan Wi-Fi! Cabang Utama berada di Jl. Tenggilis Mejoyo Utara V Blok BB No.23 (bukan Selatan) dengan Wi-Fi 100 Mbps."
+            },
+            {
+                cat: "Closing yang Benar",
+                q: "Pelanggan mengakhiri chat setelah selesai makan/order dengan pesan: 'Makasih ya kak, makanannya enak banget!'. Balasan closing terbaik untuk membangun pelanggan loyal adalah...",
+                opts: [
+                    "Oke.",
+                    "Sama-sama kak.",
+                    "Alhamdulillah, senang sekali dengarnya Kak! 🥰 Terima kasih sudah jajan di NDOG! Official Surabaya. Jangan lupa mampir atau order lagi ya Kak, ditunggu repeat order-nya! 🙏🔥",
+                    "Ditunggu transferan berikutnya ya kak."
+                ],
+                ans: 2,
+                reason: "Closing yang hangat dan mengundang repeat order meninggalkan kesan positif yang kuat di ingatan pelanggan."
+            },
+            {
+                cat: "Soal Jebakan • Ganti Alamat Mendadak",
+                q: "Driver ojol sudah hampir sampai di alamat awal, lalu pelanggan tiba-tiba chat: 'Kak tolong bilang ke drivernya pindah ke alamat baru di daerah Citraland (jarak +12 km)'. Apa tindakan kasir?",
+                opts: [
+                    "Langsung suruh driver putar balik gratis tanpa bilang ke pelanggan.",
+                    "Menjelaskan dengan sopan bahwa jarak tambahan cukup jauh sehingga ada penyesuaian ongkir ojol sesuai aplikasi, dan mengonfirmasi persetujuan pelanggan sebelum meneruskan ke driver.",
+                    "Marah ke pelanggan karena merepotkan.",
+                    "Membatalkan pesanan sepihak tanpa mengembalikan uang."
+                ],
+                ans: 1,
+                reason: "Transparan soal penyesuaian ongkir jarak jauh mencegah perselisihan antara kasir, driver, dan pelanggan."
+            },
+            {
+                cat: "Etika WhatsApp",
+                q: "Mengapa kasir dilarang membalas chat WhatsApp pelanggan dengan kalimat super singkat seperti 'Y', 'G', atau 'Ok' saja?",
+                opts: [
+                    "Karena kuota internet jadi boros.",
+                    "Karena terkesan ketus, tidak menghargai pelanggan, dan berisiko menimbulkan salah paham nada bicara dalam komunikasi teks.",
+                    "Karena WhatsApp akan memblokir nomor.",
+                    "Tidak dilarang, justru lebih cepat."
+                ],
+                ans: 1,
+                reason: "Dalam chat teks tidak ada intonasi suara dan ekspresi wajah; singkatan 1 huruf selalu terbaca dingin/ketus oleh pelanggan."
+            },
+            {
+                cat: "Soal Jebakan • Prioritas Layanan",
+                q: "Saat kasir sedang melayani 1 pelanggan yang membayar di meja kasir DAN di saat bersamaan HP WA berbunyi masuk chat order baru. Apa prioritas yang paling tepat?",
+                opts: [
+                    "Menyuruh pelanggan di depan kasir berhenti dulu untuk membalas WA.",
+                    "Menyelesaikan transaksi pelanggan di depan kasir dengan senyum terlebih dahulu, lalu segera membalas chat WA dengan salam pembuka yang ramah.",
+                    "Mengabaikan WA selama 2 jam sampai toko sepi.",
+                    "Membalas WA sambil tidak menatap pelanggan di depan."
+                ],
+                ans: 1,
+                reason: "Pelanggan yang hadir fisik di depan kasir tetap diprioritaskan selesai cepat dengan ramah, lalu segera beralih ke WA."
+            },
+            {
+                cat: "Closing yang Benar",
+                q: "Sebelum mengirim kode QRIS kepada pelanggan yang baru memesan, urutan checklist 3 langkah paling aman yang harus dicek kasir adalah...",
+                opts: [
+                    "Kirim QRIS -> Tanya menu -> Tanya alamat.",
+                    "Pastikan item + varian/level pedas lengkap -> Rekap total harga + konfirmasi tipe ambil/alamat -> Kirim QRIS resmi outlet.",
+                    "Masak dulu -> Kirim QRIS -> Tanya nama.",
+                    "Tanya email -> Kirim PDF -> Kirim QRIS."
+                ],
+                ans: 1,
+                reason: "Urutan ini mencegah salah masak, salah harga, dan mempercepat proses closing tanpa bolak-balik revisi."
+            }
+        ];
+
+        let staffProfile = {};
+        let currentIdx = 0;
+        let userAnswers = new Array(QUESTIONS.length).fill(null);
+        let timerInterval = null;
+        let remainingSeconds = EXAM_DURATION_SECONDS;
+
+        // Check if Management Review Mode
+        (function initReviewMode() {
+            const params = new URLSearchParams(window.location.search);
+            if (params.get('review') === '1' && params.get('a')) {
+                document.getElementById('intro-card').classList.add('hidden');
+                const card = document.getElementById('remote-review-card');
+                card.classList.remove('hidden');
+                document.getElementById('header-badge').textContent = 'Mode Review Manajemen';
+
+                const name = params.get('n') || 'Peserta';
+                const role = params.get('r') || 'Kasir';
+                const duration = params.get('d') || '-';
+                const ansStr = params.get('a') || '';
+
+                let correctCount = 0;
+                let wrongHtml = '';
+                QUESTIONS.forEach((item, i) => {
+                    const ch = ansStr[i];
+                    const picked = (ch !== undefined && ch !== '-') ? parseInt(ch, 10) : null;
+                    if (picked === item.ans) {
+                        correctCount++;
+                    } else {
+                        const pickedText = picked !== null && item.opts[picked]
+                            ? `${String.fromCharCode(65 + picked)}. ${item.opts[picked]}`
+                            : 'Tidak dijawab';
+                        const correctText = `${String.fromCharCode(65 + item.ans)}. ${item.opts[item.ans]}`;
+                        wrongHtml += `
+                            <div class="p-5 rounded-2xl border border-red-200 bg-red-50/40 space-y-2">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-xs font-black text-red-700 uppercase font-outfit">Soal #${i + 1} • ${item.cat}</span>
+                                </div>
+                                <p class="text-sm font-bold text-brand-dark">${item.q}</p>
+                                <p class="text-xs text-red-700"><strong>Jawaban Peserta:</strong> ${pickedText}</p>
+                                <p class="text-xs text-emerald-700"><strong>Kunci Jawaban Benar:</strong> ${correctText}</p>
+                                <p class="text-xs text-gray-600 bg-white p-3 rounded-xl border border-black/5"><strong>Pembahasan:</strong> ${item.reason}</p>
+                            </div>
+                        `;
+                    }
+                });
+
+                const score = Math.round((correctCount / QUESTIONS.length) * 100);
+                card.innerHTML = `
+                    <div class="mb-6 pb-6 border-b border-gray-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <span class="text-xs font-black text-brand-orange uppercase tracking-wider font-outfit">Review Jawaban Khusus Manajemen</span>
+                            <h2 class="text-2xl md:text-3xl font-black font-outfit text-brand-dark mt-1">${name}</h2>
+                            <p class="text-xs text-gray-500">${role} • Durasi: ${duration}</p>
+                        </div>
+                        <div class="bg-orange-50 border border-orange-200 rounded-2xl px-6 py-3 text-center">
+                            <span class="text-[11px] font-bold text-gray-500 uppercase block">Skor Akhir</span>
+                            <span class="font-outfit font-black text-3xl text-brand-orange">${score}/100</span>
+                            <span class="text-[11px] font-bold text-gray-500 block">${correctCount}/${QUESTIONS.length} Benar</span>
+                        </div>
+                    </div>
+                    <h3 class="font-outfit font-black text-sm uppercase tracking-wider text-red-700 mb-4">
+                        ${wrongHtml ? `Daftar Soal yang Salah (${QUESTIONS.length - correctCount} Soal)` : 'Sempurna! Semua 30 Soal Dijawab Benar 🎉'}
+                    </h3>
+                    <div class="space-y-4">${wrongHtml}</div>
+                `;
+            }
+        })();
+
+        document.getElementById('start-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const pin = document.getElementById('staff-pin').value.trim();
+            if (pin !== ACCESS_PIN) {
+                document.getElementById('pin-error').classList.remove('hidden');
+                return;
+            }
+            document.getElementById('pin-error').classList.add('hidden');
+            staffProfile = {
+                name: document.getElementById('staff-name').value.trim(),
+                role: document.getElementById('staff-role').value,
+                email: document.getElementById('staff-email').value.trim()
+            };
+
+            document.getElementById('intro-card').classList.add('hidden');
+            document.getElementById('exam-card').classList.remove('hidden');
+            renderQuestion();
+            startTimer();
+        });
+
+        function startTimer() {
+            updateTimerDisplay();
+            timerInterval = setInterval(() => {
+                remainingSeconds--;
+                updateTimerDisplay();
+                if (remainingSeconds <= 0) {
+                    clearInterval(timerInterval);
+                    finishExam(true);
+                }
+            }, 1000);
+        }
+
+        function updateTimerDisplay() {
+            const mins = String(Math.floor(Math.max(0, remainingSeconds) / 60)).padStart(2, '0');
+            const secs = String(Math.max(0, remainingSeconds) % 60).padStart(2, '0');
+            const el = document.getElementById('timer-display');
+            el.textContent = `${mins}:${secs}`;
+            if (remainingSeconds <= 300) el.classList.add('text-red-600');
+        }
+
+        function renderQuestion() {
+            const item = QUESTIONS[currentIdx];
+            document.getElementById('progress-text').textContent = `Soal ${currentIdx + 1} dari ${QUESTIONS.length}`;
+            document.getElementById('q-category').textContent = item.cat;
+            document.getElementById('q-text').textContent = `${currentIdx + 1}. ${item.q}`;
+
+            const answeredCount = userAnswers.filter(a => a !== null).length;
+            document.getElementById('q-answered-count').textContent = `Terjawab: ${answeredCount}/${QUESTIONS.length}`;
+
+            const optionsEl = document.getElementById('q-options');
+            optionsEl.innerHTML = item.opts.map((opt, idx) => {
+                const isSelected = userAnswers[currentIdx] === idx;
+                const letter = String.fromCharCode(65 + idx);
+                return `
+                    <button type="button" onclick="selectAnswer(${idx})" class="w-full text-left p-4 rounded-2xl border transition flex items-start gap-3 ${isSelected ? 'border-brand-orange bg-orange-50 ring-2 ring-brand-orange/25' : 'border-gray-200 hover:border-brand-orange/50 hover:bg-gray-50'}">
+                        <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-black shrink-0 ${isSelected ? 'bg-brand-orange text-white' : 'bg-gray-100 text-gray-600'}">${letter}</span>
+                        <span class="text-sm font-medium text-brand-dark leading-relaxed">${opt}</span>
+                    </button>
+                `;
+            }).join('');
+
+            document.getElementById('prev-q-btn').disabled = currentIdx === 0;
+            const isLast = currentIdx === QUESTIONS.length - 1;
+            document.getElementById('next-q-btn').classList.toggle('hidden', isLast);
+            document.getElementById('submit-exam-btn').classList.toggle('hidden', !isLast);
+
+            renderNavGrid();
+        }
+
+        function renderNavGrid() {
+            const grid = document.getElementById('q-nav-grid');
+            grid.innerHTML = QUESTIONS.map((_, idx) => {
+                const answered = userAnswers[idx] !== null;
+                const active = idx === currentIdx;
+                let cls = 'bg-gray-100 text-gray-500 border-gray-200';
+                if (answered) cls = 'bg-emerald-50 text-emerald-700 border-emerald-300';
+                if (active) cls = 'bg-brand-orange text-white border-brand-orange shadow-sm';
+                return `<button type="button" onclick="jumpQuestion(${idx})" class="py-2 rounded-xl border text-xs font-bold transition ${cls}">${idx + 1}</button>`;
+            }).join('');
+        }
+
+        function selectAnswer(optIdx) {
+            userAnswers[currentIdx] = optIdx;
+            renderQuestion();
+        }
+
+        function jumpQuestion(idx) {
+            currentIdx = idx;
+            renderQuestion();
+        }
+
+        function prevQuestion() {
+            if (currentIdx > 0) {
+                currentIdx--;
+                renderQuestion();
+            }
+        }
+
+        function nextQuestion() {
+            if (currentIdx < QUESTIONS.length - 1) {
+                currentIdx++;
+                renderQuestion();
+            }
+        }
+
+        function confirmFinishExam() {
+            const unanswered = userAnswers.filter(a => a === null).length;
+            if (unanswered > 0) {
+                if (!confirm(`Masih ada ${unanswered} soal belum dijawab. Yakin ingin mengumpulkan sekarang?`)) return;
+            }
+            finishExam(false);
+        }
+
+        function finishExam(isTimeout) {
+            clearInterval(timerInterval);
+            let correctCount = 0;
+            let wrongCount = 0;
+            let unansweredCount = 0;
+            let wrongNumbers = [];
+            let answerChars = [];
+
+            QUESTIONS.forEach((item, index) => {
+                const ans = userAnswers[index];
+                if (ans === null) {
+                    unansweredCount++;
+                    wrongNumbers.push(`#${index + 1}`);
+                    answerChars.push('-');
+                } else if (ans === item.ans) {
+                    correctCount++;
+                    answerChars.push(String(ans));
+                } else {
+                    wrongCount++;
+                    wrongNumbers.push(`#${index + 1}`);
+                    answerChars.push(String(ans));
+                }
+            });
+
+            const score = Math.round((correctCount / QUESTIONS.length) * 100);
+            const usedSeconds = EXAM_DURATION_SECONDS - Math.max(0, remainingSeconds);
+            const durationText = `${Math.floor(usedSeconds / 60)} menit ${usedSeconds % 60} detik`;
+            const wrongListText = wrongNumbers.length > 0 ? wrongNumbers.join(", ") : "Tidak ada (Semua Benar!)";
+            const reviewUrl = `https://www.ndogofficial.my.id/ujian-kasir.html?review=1&n=${encodeURIComponent(staffProfile.name)}&r=${encodeURIComponent(staffProfile.role)}&d=${encodeURIComponent(durationText)}&a=${answerChars.join("")}`;
+
+            let gradeLabel = "Perlu Pendampingan (Grade D)";
+            let gradeColor = "bg-red-50 text-red-700 border-red-200";
+            if (score >= 85) { gradeLabel = "Sangat Baik (Grade A)"; gradeColor = "bg-emerald-50 text-emerald-700 border-emerald-200"; }
+            else if (score >= 70) { gradeLabel = "Baik / Lulus (Grade B)"; gradeColor = "bg-blue-50 text-blue-700 border-blue-200"; }
+            else if (score >= 55) { gradeLabel = "Cukup (Grade C)"; gradeColor = "bg-amber-50 text-amber-700 border-amber-200"; }
+
+            const waMsg = `*Halo Manajemen NDOG! Official* 💬%0ASaya telah menyelesaikan Ujian Kasir WhatsApp & Closing:%0A%0A` +
+                `- *Nama:* ${encodeURIComponent(staffProfile.name)}%0A` +
+                `- *Email:* ${encodeURIComponent(staffProfile.email)}%0A` +
+                `- *Posisi:* ${encodeURIComponent(staffProfile.role)}%0A` +
+                `- *Skor Akhir:* *${score} / 100* (${encodeURIComponent(gradeLabel)})%0A` +
+                `- *Benar:* ${correctCount}/30 | *Salah:* ${wrongCount}${unansweredCount > 0 ? ' | *Kosong:* ' + unansweredCount : ''}%0A` +
+                `- *Nomor Soal Salah:* ${encodeURIComponent(wrongListText)}%0A` +
+                `- *Waktu Pengerjaan:* ${encodeURIComponent(durationText)}${isTimeout ? ' (Waktu Habis)' : ''}%0A%0A` +
+                `🔍 *Cek Detail Jawaban & Pembahasan (Khusus Manajemen):*%0A${encodeURIComponent(reviewUrl)}%0A%0ATerima kasih!`;
+
+            const waUrl = `https://wa.me/${WA_NUMBER}?text=${waMsg}`;
+
+            document.getElementById('exam-card').classList.add('hidden');
+            const resultCard = document.getElementById('result-card');
+            resultCard.classList.remove('hidden');
+
+            resultCard.innerHTML = `
+                <div class="text-center max-w-xl mx-auto">
+                    <span class="inline-block px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-wider mb-4 border ${gradeColor} font-outfit">
+                        ${isTimeout ? 'Waktu Habis • ' : ''}${gradeLabel}
+                    </span>
+                    <h2 class="text-2xl md:text-4xl font-black font-outfit text-brand-dark mb-2">
+                        Hasil Ujian: ${staffProfile.name}
+                    </h2>
+                    <p class="text-xs text-gray-500 mb-8">${staffProfile.role} • Durasi: ${durationText}</p>
+
+                    <div class="grid grid-cols-3 gap-3 mb-8">
+                        <div class="p-4 rounded-2xl bg-orange-50 border border-orange-200">
+                            <span class="text-[11px] font-bold text-gray-500 uppercase block">Skor</span>
+                            <span class="font-outfit font-black text-3xl text-brand-orange">${score}</span>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200">
+                            <span class="text-[11px] font-bold text-gray-500 uppercase block">Benar</span>
+                            <span class="font-outfit font-black text-3xl text-emerald-700">${correctCount}</span>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-red-50 border border-red-200">
+                            <span class="text-[11px] font-bold text-gray-500 uppercase block">Salah</span>
+                            <span class="font-outfit font-black text-3xl text-red-600">${wrongCount + unansweredCount}</span>
+                        </div>
+                    </div>
+
+                    <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1fb857] text-white font-outfit font-extrabold text-sm md:text-base py-4 px-6 rounded-2xl shadow-lg transition">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>Kirim Hasil Ujian ke WA Manajemen</span>
+                    </a>
+                    <p class="text-[11px] text-gray-400 mt-4">
+                        Kunci jawaban &amp; pembahasan soal yang salah hanya dapat dibuka oleh Manajemen melalui tautan di pesan WhatsApp.
+                    </p>
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>
