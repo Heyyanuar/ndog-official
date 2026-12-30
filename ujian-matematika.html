@@ -728,6 +728,7 @@
 
             renderQuestions();
             startTimer();
+            if (window.ExamGuard) ExamGuard.start(staffProfile.name);
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
@@ -828,6 +829,8 @@
 
             isSubmitted = true;
             if (timerInterval) clearInterval(timerInterval);
+            const violations = window.ExamGuard ? ExamGuard.getViolations() : 0;
+            if (window.ExamGuard) ExamGuard.stop();
 
             let correctCount = 0;
             let wrongCount = 0;
@@ -890,6 +893,7 @@
                 `- *Skor Akhir:* *${score} / 100* (${encodeURIComponent(gradeLabel)})%0A` +
                 `- *Benar:* ${correctCount} | *Salah:* ${wrongCount}${unansweredCount > 0 ? ' | *Kosong:* ' + unansweredCount : ''}%0A` +
                 `- *Nomor Soal Salah:* ${encodeURIComponent(wrongListText)}%0A` +
+                `- *Keluar Layar / Screenshot:* ${violations}x%0A` +
                 `- *Waktu Pengerjaan:* ${encodeURIComponent(durationText)}${isTimeout ? ' (Waktu Habis)' : ''}%0A%0A` +
                 `🔍 *Cek Detail Jawaban (Khusus Manajemen):*%0A${encodeURIComponent(reviewUrl)}%0A%0ATerima kasih!`;
 
@@ -1137,5 +1141,6 @@
             container.classList.remove('hidden');
         }
     </script>
+    <script src="assets/exam-guard.js"></script>
 </body>
 </html>

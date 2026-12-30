@@ -650,6 +650,7 @@
             document.getElementById('exam-card').classList.remove('hidden');
             renderQuestion();
             startTimer();
+            if (window.ExamGuard) ExamGuard.start(staffProfile.name);
         });
 
         function startTimer() {
@@ -747,6 +748,8 @@
 
         function finishExam(isTimeout) {
             clearInterval(timerInterval);
+            const violations = window.ExamGuard ? ExamGuard.getViolations() : 0;
+            if (window.ExamGuard) ExamGuard.stop();
             let correctCount = 0;
             let wrongCount = 0;
             let unansweredCount = 0;
@@ -789,6 +792,7 @@
                 `- *Skor Akhir:* *${score} / 100* (${gradeLabel})\n` +
                 `- *Benar:* ${correctCount}/30 | *Salah:* ${wrongCount}${unansweredCount > 0 ? ' | *Kosong:* ' + unansweredCount : ''}\n` +
                 `- *Nomor Soal Salah:* ${wrongListText}\n` +
+                `- *Keluar Layar / Screenshot:* ${violations}x\n` +
                 `- *Waktu Pengerjaan:* ${durationText}${isTimeout ? ' (Waktu Habis)' : ''}\n\n` +
                 `🔍 *Cek Detail Jawaban & Pembahasan (Khusus Manajemen):*\n${reviewUrl}\n\nTerima kasih!`;
 
@@ -834,5 +838,6 @@
             `;
         }
     </script>
+    <script src="assets/exam-guard.js"></script>
 </body>
 </html>
